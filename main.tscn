@@ -1,0 +1,367 @@
+[gd_scene format=3 uid="uid://cgiv4l63f6v58"]
+
+[ext_resource type="Script" uid="uid://lapeg5gu6cs" path="res://scripts/CardManager.gd" id="1_5vw27"]
+[ext_resource type="Texture2D" uid="uid://co0j7w3xm76o2" path="res://sprites/canvas.png" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://c6pa8a5rs8e13" path="res://card_slot.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://coyr4n7lqc1tb" path="res://deck.tscn" id="3_272bh"]
+[ext_resource type="PackedScene" uid="uid://rewqobrmu8bc" path="res://exdeck.tscn" id="4_5vw27"]
+[ext_resource type="PackedScene" uid="uid://d1xu1q4pdxavr" path="res://spell.tscn" id="5_kek77"]
+[ext_resource type="PackedScene" uid="uid://722v2wdq6c76" path="res://hz.tscn" id="6_4c57u"]
+[ext_resource type="PackedScene" uid="uid://b82f2vfqgo0d7" path="res://oz.tscn" id="7_efxa6"]
+[ext_resource type="Script" uid="uid://cvocxosh62kud" path="res://scripts/CardMenu.gd" id="9_kek77"]
+[ext_resource type="PackedScene" uid="uid://dpn1p5xjnmcwb" path="res://spirit_slot.tscn" id="9_ycdy4"]
+[ext_resource type="Texture2D" uid="uid://bu01rc5yfj4hx" path="res://cards/ex/A.K.A. Manto [Sin Doll].png" id="10_4c57u"]
+[ext_resource type="PackedScene" uid="uid://cj60le41alfwp" path="res://PopMenu.tscn" id="10_dg77c"]
+
+[node name="Main" type="Node2D" unique_id=1049606065]
+script = ExtResource("1_5vw27")
+metadata/_edit_lock_ = true
+
+[node name="BackGround" type="Node2D" parent="." unique_id=1532491048]
+visible = false
+
+[node name="Canvas" type="Sprite2D" parent="BackGround" unique_id=803100574]
+modulate = Color(3.970787e-07, 0.20849267, 0.28208858, 1)
+position = Vector2(135.36365, 201.39468)
+scale = Vector2(1.0120915, 1.0120916)
+texture = ExtResource("1_ig7tw")
+
+[node name="board" type="Node2D" parent="." unique_id=1276550149]
+position = Vector2(320, 10)
+scale = Vector2(1.4004503, 1.4004503)
+
+[node name="CardSlot00" parent="board" unique_id=1318136859 instance=ExtResource("2_0xm2m")]
+position = Vector2(22.13573, 6)
+
+[node name="CardSlot01" parent="board" unique_id=555370967 instance=ExtResource("2_0xm2m")]
+position = Vector2(87.82888, 6)
+
+[node name="CardSlot02" parent="board" unique_id=2055364158 instance=ExtResource("2_0xm2m")]
+position = Vector2(158.52043, 6)
+
+[node name="CardSlot03" parent="board" unique_id=1765049901 instance=ExtResource("2_0xm2m")]
+position = Vector2(226.35576, 6)
+
+[node name="CardSlot04" parent="board" unique_id=373630182 instance=ExtResource("2_0xm2m")]
+position = Vector2(302.75977, 6)
+
+[node name="CardSlot10" parent="board" unique_id=591391047 instance=ExtResource("2_0xm2m")]
+position = Vector2(22.13573, 71)
+
+[node name="CardSlot11" parent="board" unique_id=291158726 instance=ExtResource("2_0xm2m")]
+position = Vector2(87.82888, 71)
+
+[node name="CardSlot12" parent="board" unique_id=10272686 instance=ExtResource("2_0xm2m")]
+position = Vector2(158.52043, 71)
+
+[node name="CardSlot13" parent="board" unique_id=90734263 instance=ExtResource("2_0xm2m")]
+position = Vector2(226.35576, 71)
+
+[node name="CardSlot14" parent="board" unique_id=702091617 instance=ExtResource("2_0xm2m")]
+position = Vector2(302.75977, 71)
+
+[node name="CardSlot20" parent="board" unique_id=1501951920 instance=ExtResource("2_0xm2m")]
+position = Vector2(22.13573, 136)
+
+[node name="CardSlot21" parent="board" unique_id=2035374945 instance=ExtResource("2_0xm2m")]
+position = Vector2(87.82888, 136)
+
+[node name="CardSlot22" parent="board" unique_id=1549439253 instance=ExtResource("2_0xm2m")]
+position = Vector2(158.52043, 137)
+
+[node name="CardSlot23" parent="board" unique_id=235230955 instance=ExtResource("2_0xm2m")]
+position = Vector2(226.35576, 137)
+
+[node name="CardSlot24" parent="board" unique_id=2021574512 instance=ExtResource("2_0xm2m")]
+position = Vector2(302.75977, 137)
+
+[node name="CardSlot30" parent="board" unique_id=773441877 instance=ExtResource("2_0xm2m")]
+position = Vector2(22.13573, 202)
+
+[node name="CardSlot31" parent="board" unique_id=1865265143 instance=ExtResource("2_0xm2m")]
+position = Vector2(87.82888, 201)
+
+[node name="CardSlot32" parent="board" unique_id=502234923 instance=ExtResource("2_0xm2m")]
+position = Vector2(158.52043, 202)
+
+[node name="CardSlot33" parent="board" unique_id=263723242 instance=ExtResource("2_0xm2m")]
+position = Vector2(226.35576, 202)
+
+[node name="CardSlot34" parent="board" unique_id=208721207 instance=ExtResource("2_0xm2m")]
+position = Vector2(302.75977, 202)
+
+[node name="CardSlot40" parent="board" unique_id=534846012 instance=ExtResource("2_0xm2m")]
+position = Vector2(22.13573, 267)
+
+[node name="CardSlot41" parent="board" unique_id=921360428 instance=ExtResource("2_0xm2m")]
+position = Vector2(87.82888, 267)
+
+[node name="CardSlot42" parent="board" unique_id=1852761414 instance=ExtResource("2_0xm2m")]
+position = Vector2(158.52043, 268)
+
+[node name="CardSlot43" parent="board" unique_id=1204137688 instance=ExtResource("2_0xm2m")]
+position = Vector2(226.35576, 268)
+
+[node name="CardSlot44" parent="board" unique_id=374544881 instance=ExtResource("2_0xm2m")]
+position = Vector2(302.75977, 268)
+
+[node name="P1" type="Node2D" parent="." unique_id=1109558521]
+position = Vector2(320, 10)
+scale = Vector2(1.4004503, 1.4004503)
+
+[node name="Hand" parent="P1" unique_id=1445974327 instance=ExtResource("2_0xm2m")]
+position = Vector2(193.50917, 501.2673)
+
+[node name="deck" parent="P1" unique_id=1022496250 instance=ExtResource("3_272bh")]
+position = Vector2(-51.947678, 263.5819)
+
+[node name="deck2" parent="P1" unique_id=99871480 instance=ExtResource("3_272bh")]
+position = Vector2(-169.94533, 263.48666)
+
+[node name="ex" parent="P1" unique_id=1457633637 instance=ExtResource("4_5vw27")]
+position = Vector2(-105.68029, 263.48666)
+
+[node name="sc0" parent="P1" unique_id=824244068 instance=ExtResource("5_kek77")]
+position = Vector2(-143.94768, 186.86787)
+
+[node name="sc1" parent="P1" unique_id=607037878 instance=ExtResource("5_kek77")]
+position = Vector2(-96.94768, 186.86787)
+
+[node name="sc2" parent="P1" unique_id=1585434115 instance=ExtResource("5_kek77")]
+position = Vector2(-49.947678, 186.86787)
+
+[node name="hz" parent="P1" unique_id=432825826 instance=ExtResource("6_4c57u")]
+position = Vector2(374.87936, 154.88881)
+
+[node name="oz" parent="P1" unique_id=1785432716 instance=ExtResource("7_efxa6")]
+position = Vector2(424.87936, 154.88881)
+
+[node name="spirit_0" parent="P1" unique_id=1762512056 instance=ExtResource("9_ycdy4")]
+position = Vector2(375.59344, 239.20876)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_1" parent="P1" unique_id=2091659231 instance=ExtResource("9_ycdy4")]
+position = Vector2(409.15408, 239.20876)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_2" parent="P1" unique_id=670835467 instance=ExtResource("9_ycdy4")]
+position = Vector2(442.71472, 239.20876)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_3" parent="P1" unique_id=510092238 instance=ExtResource("9_ycdy4")]
+position = Vector2(476.9894, 239.20876)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_4" parent="P1" unique_id=1284802905 instance=ExtResource("9_ycdy4")]
+position = Vector2(511.2641, 239.20876)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_5" parent="P1" unique_id=1008278985 instance=ExtResource("9_ycdy4")]
+position = Vector2(544.8247, 239.20876)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_6" parent="P1" unique_id=1098238431 instance=ExtResource("9_ycdy4")]
+position = Vector2(375.59344, 285.6224)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_7" parent="P1" unique_id=172750184 instance=ExtResource("9_ycdy4")]
+position = Vector2(409.15408, 285.6224)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_8" parent="P1" unique_id=1029283480 instance=ExtResource("9_ycdy4")]
+position = Vector2(442.71472, 285.6224)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_9" parent="P1" unique_id=190504379 instance=ExtResource("9_ycdy4")]
+position = Vector2(476.9894, 285.6224)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_10" parent="P1" unique_id=2003642138 instance=ExtResource("9_ycdy4")]
+position = Vector2(511.2641, 285.6224)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_11" parent="P1" unique_id=1028704979 instance=ExtResource("9_ycdy4")]
+position = Vector2(544.8247, 285.6224)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="P2" type="Node2D" parent="." unique_id=1897343917]
+position = Vector2(320, 10)
+rotation = 3.1415927
+scale = Vector2(1.4004503, 1.4004503)
+
+[node name="Hand" parent="P2" unique_id=1961507956 instance=ExtResource("2_0xm2m")]
+position = Vector2(-171.37344, 94.96947)
+rotation = 3.1415925
+
+[node name="deck" parent="P2" unique_id=1222845602 instance=ExtResource("3_272bh")]
+position = Vector2(-419.79956, -66.40717)
+
+[node name="deck2" parent="P2" unique_id=1216200371 instance=ExtResource("3_272bh")]
+position = Vector2(-564.8183, -68.54933)
+
+[node name="ex" parent="P2" unique_id=1357239773 instance=ExtResource("4_5vw27")]
+position = Vector2(-473.7996, -68.40717)
+
+[node name="sc0" parent="P2" unique_id=1188485058 instance=ExtResource("5_kek77")]
+position = Vector2(-511.7996, -142.40717)
+
+[node name="sc1" parent="P2" unique_id=1201727264 instance=ExtResource("5_kek77")]
+position = Vector2(-464.7996, -142.40717)
+
+[node name="sc2" parent="P2" unique_id=1302733552 instance=ExtResource("5_kek77")]
+position = Vector2(-417.79956, -142.40717)
+
+[node name="hz" parent="P2" unique_id=247835995 instance=ExtResource("6_4c57u")]
+position = Vector2(6.7866945, -178.28383)
+
+[node name="oz" parent="P2" unique_id=357844766 instance=ExtResource("7_efxa6")]
+position = Vector2(56.786694, -178.28383)
+
+[node name="spirit_0" parent="P2" unique_id=74925379 instance=ExtResource("9_ycdy4")]
+position = Vector2(-4.9983892, -96.39759)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_1" parent="P2" unique_id=551084807 instance=ExtResource("9_ycdy4")]
+position = Vector2(28.562248, -96.39759)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_2" parent="P2" unique_id=117968237 instance=ExtResource("9_ycdy4")]
+position = Vector2(62.122887, -96.39759)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_3" parent="P2" unique_id=1679265536 instance=ExtResource("9_ycdy4")]
+position = Vector2(96.397575, -96.39759)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_4" parent="P2" unique_id=2033558228 instance=ExtResource("9_ycdy4")]
+position = Vector2(130.67227, -96.39759)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_5" parent="P2" unique_id=863816138 instance=ExtResource("9_ycdy4")]
+position = Vector2(164.23288, -96.39759)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_6" parent="P2" unique_id=167789508 instance=ExtResource("9_ycdy4")]
+position = Vector2(-4.9983892, -49.983936)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_7" parent="P2" unique_id=1212769446 instance=ExtResource("9_ycdy4")]
+position = Vector2(28.562248, -49.983936)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_8" parent="P2" unique_id=1840889701 instance=ExtResource("9_ycdy4")]
+position = Vector2(62.122887, -49.983936)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_9" parent="P2" unique_id=1388814556 instance=ExtResource("9_ycdy4")]
+position = Vector2(96.397575, -49.983936)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_10" parent="P2" unique_id=1095323523 instance=ExtResource("9_ycdy4")]
+position = Vector2(130.67227, -49.983936)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="spirit_11" parent="P2" unique_id=364177246 instance=ExtResource("9_ycdy4")]
+position = Vector2(164.23288, -49.983936)
+scale = Vector2(0.714056, 0.714056)
+
+[node name="Control" type="Control" parent="." unique_id=101874125]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="hp1" type="TextEdit" parent="Control" unique_id=704878429]
+layout_mode = 0
+offset_left = 38.0
+offset_top = 330.0
+offset_right = 96.0
+offset_bottom = 356.0
+offset_transform_enabled = true
+text = "8000"
+
+[node name="hp2" type="TextEdit" parent="Control" unique_id=344758778]
+layout_mode = 0
+offset_left = 1055.0
+offset_top = 124.0
+offset_right = 1113.0
+offset_bottom = 150.0
+offset_transform_enabled = true
+text = "8000"
+
+[node name="menu" type="MenuButton" parent="Control" unique_id=233682062]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 120.0
+offset_top = 398.0
+offset_right = 128.0
+offset_bottom = 406.0
+toggle_mode = false
+switch_on_hover = true
+item_count = 8
+popup/item_0/text = "turn"
+popup/item_0/id = 0
+popup/item_1/text = "flip"
+popup/item_1/id = 1
+popup/item_2/text = "draw"
+popup/item_2/id = 2
+popup/item_3/text = "search"
+popup/item_3/id = 3
+popup/item_4/text = "populate"
+popup/item_4/id = 4
+popup/item_5/text = "hz"
+popup/item_5/id = 5
+popup/item_6/text = "oz"
+popup/item_6/id = 6
+popup/item_7/text = "dissmiss"
+popup/item_7/id = 7
+script = ExtResource("9_kek77")
+
+[node name="Preview" type="Sprite2D" parent="Control" unique_id=381508509]
+visible = false
+position = Vector2(19, 17)
+texture = ExtResource("10_4c57u")
+centered = false
+
+[node name="ItemListSC" parent="Control" unique_id=1911449053 instance=ExtResource("10_dg77c")]
+clip_contents = false
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_bottom = 0.0
+offset_left = 481.0
+offset_top = 31.0
+offset_right = 1131.0
+offset_bottom = 631.0
+grow_horizontal = 0
+grow_vertical = 1
+isSpell = true
+
+[node name="ItemListEX" parent="Control" unique_id=1993328723 instance=ExtResource("10_dg77c")]
+clip_contents = false
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_bottom = 0.0
+offset_left = 481.0
+offset_top = 31.0
+offset_right = 1131.0
+offset_bottom = 631.0
+grow_horizontal = 0
+grow_vertical = 1
+isEx = true
+
+[node name="ItemList" parent="Control" unique_id=356418553 instance=ExtResource("10_dg77c")]
+clip_contents = false
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_bottom = 0.0
+offset_left = 481.0
+offset_top = 31.0
+offset_right = 1131.0
+offset_bottom = 631.0
+grow_horizontal = 0
+grow_vertical = 1

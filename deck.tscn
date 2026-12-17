@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://coyr4n7lqc1tb"]
+
+[ext_resource type="PackedScene" uid="uid://c6pa8a5rs8e13" path="res://card_slot.tscn" id="1_f0yuw"]
+[ext_resource type="Texture2D" uid="uid://c06cbwkobouth" path="res://sprites/border_deck.png" id="2_rqxj1"]
+
+[node name="CardSlot" unique_id=555370967 instance=ExtResource("1_f0yuw")]
+
+[node name="Border" parent="." index="1" unique_id=30165570]
+modulate = Color(0.7374125, 0.54584503, 0.27277806, 1)
+texture = ExtResource("2_rqxj1")

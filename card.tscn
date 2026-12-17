@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cx6yi82khdl4b"]
+
+[ext_resource type="Texture2D" uid="uid://d3eyg6weidtvc" path="res://cards/spell/Brilliance [Rainbow Brilliance Palm] [Amulet Spell Card].png" id="1_txfwj"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://Card.gd" id="2_rjlel"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_q5obu"]
+
+[node name="Card" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_txfwj")
+centered = false
+script = ExtResource("2_rjlel")
+Backside = ExtResource("3_q5obu")

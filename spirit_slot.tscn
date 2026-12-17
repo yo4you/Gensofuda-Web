@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dpn1p5xjnmcwb"]
+
+[ext_resource type="PackedScene" uid="uid://c6pa8a5rs8e13" path="res://card_slot.tscn" id="1_1g7sc"]
+[ext_resource type="PackedScene" uid="uid://cx6yi82khdl4b" path="res://card.tscn" id="2_ilfgr"]
+[ext_resource type="Texture2D" uid="uid://b5gyuimvi8s67" path="res://cards/meta/spirit_front.png" id="3_russ2"]
+[ext_resource type="Texture2D" uid="uid://jtoukolg5y0v" path="res://cards/meta/spirit_back.png" id="4_8grwm"]
+
+[node name="CardSlot" unique_id=555370967 node_paths=PackedStringArray("Cards") instance=ExtResource("1_1g7sc")]
+spell_targets = 2
+Cards = [NodePath("Card")]
+
+[node name="Card" parent="." index="2" unique_id=697532299 instance=ExtResource("2_ilfgr")]
+position = Vector2(3.5527137e-15, 0)
+scale = Vector2(0.060240965, 0.06024096)
+texture = ExtResource("3_russ2")
+Backside = ExtResource("4_8grwm")

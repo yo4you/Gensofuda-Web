@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c6pa8a5rs8e13"]
+
+[ext_resource type="Texture2D" uid="uid://dvwipjavm5fwh" path="res://sprites/border.png" id="1_4idj3"]
+[ext_resource type="Script" uid="uid://ckg164t88ksom" path="res://scripts/CardSlot.gd" id="1_jmuc5"]
+
+[node name="CardSlot" type="Area2D" unique_id=555370967]
+script = ExtResource("1_jmuc5")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=794517069]
+position = Vector2(-12, -17)
+scale = Vector2(2.125, 3.0312502)
+polygon = PackedVector2Array(6, 6, 26, 6, 26, 26, 6, 26)
+metadata/_edit_lock_ = true
+
+[node name="Border" type="Sprite2D" parent="." unique_id=30165570]
+position = Vector2(22.125, 31.624992)
+scale = Vector2(0.064814806, 0.06481481)
+texture = ExtResource("1_4idj3")
+metadata/_edit_lock_ = true
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]
