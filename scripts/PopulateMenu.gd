@@ -1,6 +1,6 @@
 extends ItemList
 
-@onready var img_left = $"../preview/Sprite2D"
+@onready var img_left = $"../Preview"
 @onready var Preview = $"../Preview"
 
 @export var isSpell : bool
@@ -169,18 +169,20 @@ func _ready() -> void:
 		collection = ex_cards
 			
 	for spell in collection :
-		var img = Image.new()
-		img.load(spell)
-		#add_item(spell,ImageTexture.create_from_image(img))
-		var i = add_icon_item(ImageTexture.create_from_image(img))
+		var image = Image.new()
+		image.load(ProjectSettings.globalize_path(spell))		
+		var i = add_icon_item(ImageTexture.create_from_image(image))
 		var txt = spell.get_slice("/",4).get_slice(".",0)
 		set_item_tooltip(i, txt)
 
 func _on_item_selected(index: int) -> void:
+	var man : CardManager = get_tree().current_scene 
+	var new_cards : Array[Card] = []
+	
 	var newcard : Card = PrefabCard.instantiate()
 	newcard.set("texture", get_item_icon(index))
-	slot.AddCard(newcard)
-	newcard.Flip()
+	new_cards.append(newcard)
+	man.AddCard(slot, new_cards)
 	Preview.hide()
 	hide()
 
@@ -188,12 +190,21 @@ func PopFor(pslot : CardSlot):
 	slot = pslot
 	deselect_all()
 
-func _on_item_clicked(index: int, at_position: Vector2, mouse_button_index: int) -> void:
+func _on_item_clicked(index: int, _at_position: Vector2, mouse_button_index: int) -> void:
 	if mouse_button_index == 2:
 		Preview.show()
 		Preview.texture = get_item_icon(index)
-	
 
+func _process(_delta: float) -> void:
+	if not visible:
+		return
+	if Input.is_action_pressed("Focus"):
+		var hover_i = get_item_at_position(get_viewport().get_mouse_position())
+		print(get_item_tooltip(hover_i))
+		Preview.show()
+		#Preview.texture = Cards[-1] .texture
+	else :
+		Preview.hide()
 
-func _on_gui_input(event: InputEvent) -> void:
-	pass # Replace with function body.
+func _on_gui_input(_event: InputEvent) -> void:
+	pass 

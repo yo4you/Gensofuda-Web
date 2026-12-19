@@ -6,6 +6,11 @@ var slot : CardSlot
 @onready var OZ = $"../../P1/oz"
 @onready var hand = $"../../P1/Hand"
 
+func Show(pslot : CardSlot):
+	slot = pslot
+	#todo determine options
+	show_popup()
+
 func _button_pressed():
 	print("Hello world!")
 

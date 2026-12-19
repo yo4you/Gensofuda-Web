@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cj60le41alfwp"]
 
-[ext_resource type="Script" uid="uid://btabyivixa436" path="res://PopulateMenu.gd" id="1_uxejs"]
+[ext_resource type="Script" uid="uid://btabyivixa436" path="res://scripts/PopulateMenu.gd" id="1_uxejs"]
 [ext_resource type="PackedScene" uid="uid://cx6yi82khdl4b" path="res://card.tscn" id="2_ll7sf"]
 
 [node name="ItemList" type="ItemList" unique_id=356418553]

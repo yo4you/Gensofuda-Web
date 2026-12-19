@@ -2,15 +2,9 @@
 
 [ext_resource type="PackedScene" uid="uid://c6pa8a5rs8e13" path="res://card_slot.tscn" id="1_h1yon"]
 [ext_resource type="Texture2D" uid="uid://gbcepg5jhjuq" path="res://sprites/oz.png" id="2_h1yon"]
-[ext_resource type="Texture2D" uid="uid://b5gyuimvi8s67" path="res://cards/meta/spirit_front.png" id="3_pcd1f"]
-[ext_resource type="Texture2D" uid="uid://jtoukolg5y0v" path="res://cards/meta/spirit_back.png" id="4_bmn58"]
 
 [node name="CardSlot" unique_id=555370967 instance=ExtResource("1_h1yon")]
 
 [node name="Border" parent="." index="1" unique_id=30165570]
 modulate = Color(0.802603, 0.4763379, 0.90895617, 1)
 texture = ExtResource("2_h1yon")
-
-[node name="Card" parent="." index="2" unique_id=697532299]
-texture = ExtResource("3_pcd1f")
-Backside = ExtResource("4_bmn58")

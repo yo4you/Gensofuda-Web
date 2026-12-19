@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://cbsj7vxnyta5p"]
+
+[ext_resource type="Script" uid="uid://cqrmwbk8c7fvo" path="res://scripts/HpTracker.gd" id="1_h0dse"]
+
+[node name="HP" type="VBoxContainer" unique_id=2006381852]
+offset_right = 77.0
+offset_bottom = 109.0
+alignment = 1
+script = ExtResource("1_h0dse")
+
+[node name="tracker" type="TextEdit" parent="." unique_id=327160373]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+text = "8000"
+
+[node name="1k" type="HBoxContainer" parent="." unique_id=665707533]
+layout_mode = 2
+alignment = 1
+
+[node name="-" type="Button" parent="1k" unique_id=324081704]
+layout_mode = 2
+text = "-"
+
+[node name="Label" type="Label" parent="1k" unique_id=1563190867]
+layout_mode = 2
+text = "1000"
+
+[node name="+" type="Button" parent="1k" unique_id=2091367926]
+layout_mode = 2
+text = "+
+"
+
+[node name="100" type="HBoxContainer" parent="." unique_id=1856491409]
+layout_mode = 2
+alignment = 1
+
+[node name="-" type="Button" parent="100" unique_id=163229728]
+layout_mode = 2
+text = "-"
+
+[node name="Label" type="Label" parent="100" unique_id=1847297388]
+layout_mode = 2
+text = "100"
+
+[node name="+" type="Button" parent="100" unique_id=450127381]
+layout_mode = 2
+text = "+
+"
+
+[connection signal="pressed" from="1k/-" to="." method="_on__pressed_minusThousand"]
+[connection signal="pressed" from="1k/+" to="." method="_on__pressedThousand"]
+[connection signal="pressed" from="100/-" to="." method="_on__pressedMinusHundred"]
+[connection signal="pressed" from="100/+" to="." method="_on__pressedHundred"]

@@ -9,13 +9,14 @@ script = ExtResource("1_jmuc5")
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=794517069]
 position = Vector2(-12, -17)
 scale = Vector2(2.125, 3.0312502)
-polygon = PackedVector2Array(6, 6, 26, 6, 26, 26, 6, 26)
+polygon = PackedVector2Array(-4.3529415, -4.226803, 15.647053, -4.226803, 15.647053, 15.773195, -4.3529415, 15.773195)
 metadata/_edit_lock_ = true
 
 [node name="Border" type="Sprite2D" parent="." unique_id=30165570]
-position = Vector2(22.125, 31.624992)
 scale = Vector2(0.064814806, 0.06481481)
 texture = ExtResource("1_4idj3")
 metadata/_edit_lock_ = true
 
 [connection signal="input_event" from="." to="." method="_on_input_event"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
