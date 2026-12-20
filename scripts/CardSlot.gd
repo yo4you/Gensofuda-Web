@@ -50,17 +50,16 @@ func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> voi
 			CardManager.Hover.Stop()
 			drag_start = Vector2.ZERO
 	# rmb pressed
-	if (Cards):
-		if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_RIGHT and event.is_pressed() and menu:
-			CardManager.Preview.show()
-			CardManager.Preview.texture = Cards[-1] .texture
-		elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_RIGHT and event.is_released() and menu:
-			CardManager.Preview.hide()
+	#if (Cards):
+		#if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_RIGHT and event.is_pressed() and menu:
+			#CardManager.Preview.show()
+			#CardManager.Preview.texture = Cards[-1] .texture
+		#elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_RIGHT and event.is_released() and menu:
+			#CardManager.Preview.hide()
 
 func _process(_delta: float) -> void:
 	if not mouse_hover:
 		return
-	
 	if drag_start != Vector2.ZERO and drag_start.distance_to(get_viewport().get_mouse_position()) > 10  and len(Cards):
 		CardManager.Hover.show()
 		CardManager.Hover.slot = self

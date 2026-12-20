@@ -17,6 +17,8 @@
 [ext_resource type="Script" uid="uid://dwbxli6rmdxpr" path="res://scripts/Hand.gd" id="12_yaehf"]
 [ext_resource type="Texture2D" uid="uid://bu01rc5yfj4hx" path="res://cards/ex/A.K.A. Manto [Sin Doll].png" id="12_ycdy4"]
 [ext_resource type="PackedScene" uid="uid://5fbwp7250hjs" path="res://card_texture.tscn" id="13_074og"]
+[ext_resource type="PackedScene" uid="uid://cx6yi82khdl4b" path="res://card.tscn" id="14_cegan"]
+[ext_resource type="Script" uid="uid://bs7hor3i853mg" path="res://SearchMenu.gd" id="16_cegan"]
 
 [node name="Main" type="Node2D" unique_id=1049606065]
 script = ExtResource("1_5vw27")
@@ -278,29 +280,6 @@ scale = Vector2(0.714056, 0.714056)
 position = Vector2(219.92924, 5.712429)
 scale = Vector2(0.714056, 0.714056)
 
-[node name="Hand" type="ScrollContainer" parent="." unique_id=960677573]
-anchors_preset = 12
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_top = 350.0
-offset_right = 1150.0
-offset_bottom = 649.9999
-grow_horizontal = 2
-grow_vertical = 0
-size_flags_horizontal = 3
-size_flags_vertical = 10
-offset_transform_position = Vector2(1.345, 0)
-script = ExtResource("12_yaehf")
-PrefabCard = ExtResource("13_074og")
-metadata/_edit_use_anchors_ = true
-
-[node name="Cards" type="HBoxContainer" parent="Hand" unique_id=1985077586]
-propagate_maximum_size = false
-layout_mode = 2
-size_flags_vertical = 3
-layout_direction = 2
-
 [node name="Control" type="Control" parent="." unique_id=101874125]
 layout_mode = 3
 anchors_preset = 0
@@ -354,7 +333,7 @@ texture = ExtResource("12_ycdy4")
 centered = false
 
 [node name="ItemListSC" parent="Control" unique_id=1911449053 instance=ExtResource("10_dg77c")]
-clip_contents = false
+z_index = 6
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -365,10 +344,9 @@ offset_right = 1121.0
 offset_bottom = 562.0
 grow_horizontal = 0
 grow_vertical = 1
-isSpell = true
 
 [node name="ItemListEX" parent="Control" unique_id=1993328723 instance=ExtResource("10_dg77c")]
-clip_contents = false
+z_index = 6
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -379,10 +357,9 @@ offset_right = 1106.0
 offset_bottom = 568.0
 grow_horizontal = 0
 grow_vertical = 1
-isEx = true
 
 [node name="ItemList" parent="Control" unique_id=356418553 instance=ExtResource("10_dg77c")]
-clip_contents = false
+z_index = 6
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -394,7 +371,56 @@ offset_bottom = 568.0
 grow_horizontal = 0
 grow_vertical = 1
 
+[node name="Search" type="ItemList" parent="Control" unique_id=357189341]
+visible = false
+z_index = 6
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 500.0
+offset_top = 69.0
+offset_right = 1093.0
+offset_bottom = 568.0
+grow_horizontal = 0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+allow_search = false
+text_overrun_behavior = 5
+max_columns = 4
+same_column_width = true
+icon_scale = 0.3
+script = ExtResource("16_cegan")
+PrefabCard = ExtResource("14_cegan")
+
+[node name="Hand" type="ScrollContainer" parent="." unique_id=960677573]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 350.0
+offset_right = 1150.0
+offset_bottom = 649.9999
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 3
+size_flags_vertical = 10
+offset_transform_position = Vector2(1.345, 0)
+script = ExtResource("12_yaehf")
+PrefabCard = ExtResource("13_074og")
+metadata/_edit_use_anchors_ = true
+
+[node name="Cards" type="HBoxContainer" parent="Hand" unique_id=1985077586]
+propagate_maximum_size = false
+layout_mode = 2
+size_flags_vertical = 3
+layout_direction = 2
+
 [connection signal="cards_changed" from="P1/Hand" to="Hand" method="_on_hand_cards_changed"]
+[connection signal="empty_clicked" from="Control/Search" to="Control/Search" method="_on_empty_clicked"]
+[connection signal="gui_input" from="Control/Search" to="Control/Search" method="_on_gui_input"]
+[connection signal="item_clicked" from="Control/Search" to="Control/Search" method="_on_item_clicked"]
+[connection signal="item_selected" from="Control/Search" to="Control/Search" method="_on_item_selected"]
 [connection signal="gui_input" from="Hand" to="Hand" method="_on_gui_input"]
 [connection signal="mouse_entered" from="Hand" to="Hand" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="Hand" to="Hand" method="_on_mouse_exited"]

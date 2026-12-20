@@ -5,6 +5,7 @@ extends Node2D
 @onready var spell_pop = $Control/ItemListSC
 @onready var ex_pop = $Control/ItemListEX
 @onready var gen_pop = $Control/ItemList
+@onready var search_menu: ItemList = $Control/Search
 
 static var HZ : CardSlot
 static var OZ : CardSlot
@@ -67,9 +68,11 @@ func Shuffle(slot : CardSlot):
 	slot.Update()
 
 func Search(slot):
-	print("serc")
-	slot.Update()
-
+	if len(slot.Cards) == 0:
+		return
+	search_menu.show()
+	search_menu.Show(slot)
+	
 func Delete(slot):
 	for card in slot.Cards:
 		card.queue_free()
