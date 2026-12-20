@@ -190,19 +190,18 @@ func PopFor(pslot : CardSlot):
 	slot = pslot
 	deselect_all()
 
-func _on_item_clicked(index: int, _at_position: Vector2, mouse_button_index: int) -> void:
-	if mouse_button_index == 2:
-		Preview.show()
-		Preview.texture = get_item_icon(index)
+#func _on_item_clicked(index: int, _at_position: Vector2, mouse_button_index: int) -> void:
+	#if mouse_button_index == 2:
+		#Preview.show()
+		#Preview.texture = get_item_icon(index)
 
 func _process(_delta: float) -> void:
 	if not visible:
 		return
 	if Input.is_action_pressed("Focus"):
-		var hover_i = get_item_at_position(get_viewport().get_mouse_position())
-		print(get_item_tooltip(hover_i))
+		var hover_i = get_item_at_position(get_local_mouse_position())
+		Preview.texture = get_item_icon(hover_i)
 		Preview.show()
-		#Preview.texture = Cards[-1] .texture
 	else :
 		Preview.hide()
 

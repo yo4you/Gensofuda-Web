@@ -8,8 +8,8 @@ class_name CardSlot
 @onready var hand = $"../../P1/Hand"
 @onready var Preview = $"../../Control/Preview"
 
-var mouse 
-var drag_start
+var mouse_hover 
+var drag_start = Vector2.ZERO
 
 func RemoveCard(n):
 	Cards.remove_at(n)
@@ -30,10 +30,14 @@ func AddCard(card):
 func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> void:
 	var menu = $"../../Control/menu"
 	# lmb pressed
+	if event is InputEventMouseButton and event.button_index:
+		drag_start = get_viewport().get_mouse_position()
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.is_released() and menu:
-		menu.set_position(get_viewport().get_mouse_position())
-		menu.show()
-		menu.Show(self)
+		if drag_start != Vector2.ZERO :
+			menu.set_position(get_viewport().get_mouse_position())
+			menu.show()
+			menu.Show(self)
+		drag_start = Vector2.ZERO
 	# rmb pressed
 	if (Cards):
 		if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_RIGHT and event.is_pressed() and menu:
@@ -43,7 +47,7 @@ func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> voi
 			Preview.hide()
 
 func _process(_delta: float) -> void:
-	if not mouse:
+	if not mouse_hover:
 		return
 	var man : CardManager = get_tree().current_scene 
 
@@ -75,8 +79,8 @@ func _process(_delta: float) -> void:
 		man.Populate(self)
 
 func _on_mouse_entered() -> void:
-	mouse = true
+	mouse_hover = true
 
 
 func _on_mouse_exited() -> void:
-	mouse = false
+	mouse_hover = false
