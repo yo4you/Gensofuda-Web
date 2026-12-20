@@ -1,6 +1,6 @@
 class_name Card
 
-extends Sprite2D
+extends CanvasItem
 @export var Backside : Texture2D
 
 var FaceUp = true
@@ -9,9 +9,9 @@ var Option = false
 
 func Flip():
 	FaceUp = not FaceUp
-	var tex = texture
-	texture = Backside
+	var tex =  get("texture")
+	set("texture", Backside)
 	Backside = tex
 
 func Rotate():
-	rotate(deg_to_rad(90))
+	call("rotate", deg_to_rad(90))

@@ -13,8 +13,10 @@
 [ext_resource type="PackedScene" uid="uid://cj60le41alfwp" path="res://PopMenu.tscn" id="10_dg77c"]
 [ext_resource type="Texture2D" uid="uid://d3eyg6weidtvc" path="res://cards/spell/Brilliance [Rainbow Brilliance Palm] [Amulet Spell Card].png" id="10_w48qg"]
 [ext_resource type="PackedScene" uid="uid://cbsj7vxnyta5p" path="res://HP.tscn" id="10_ycdy4"]
-[ext_resource type="Script" uid="uid://cimhci5gy4rn0" path="res://Hover.gd" id="11_vivmo"]
+[ext_resource type="Script" uid="uid://cimhci5gy4rn0" path="res://scripts/Hover.gd" id="11_vivmo"]
+[ext_resource type="Script" uid="uid://dwbxli6rmdxpr" path="res://scripts/Hand.gd" id="12_yaehf"]
 [ext_resource type="Texture2D" uid="uid://bu01rc5yfj4hx" path="res://cards/ex/A.K.A. Manto [Sin Doll].png" id="12_ycdy4"]
+[ext_resource type="PackedScene" uid="uid://5fbwp7250hjs" path="res://card_texture.tscn" id="13_074og"]
 
 [node name="Main" type="Node2D" unique_id=1049606065]
 script = ExtResource("1_5vw27")
@@ -276,6 +278,29 @@ scale = Vector2(0.714056, 0.714056)
 position = Vector2(219.92924, 5.712429)
 scale = Vector2(0.714056, 0.714056)
 
+[node name="Hand" type="ScrollContainer" parent="." unique_id=960677573]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 350.0
+offset_right = 1150.0
+offset_bottom = 649.9999
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 3
+size_flags_vertical = 10
+offset_transform_position = Vector2(1.345, 0)
+script = ExtResource("12_yaehf")
+PrefabCard = ExtResource("13_074og")
+metadata/_edit_use_anchors_ = true
+
+[node name="Cards" type="HBoxContainer" parent="Hand" unique_id=1985077586]
+propagate_maximum_size = false
+layout_mode = 2
+size_flags_vertical = 3
+layout_direction = 2
+
 [node name="Control" type="Control" parent="." unique_id=101874125]
 layout_mode = 3
 anchors_preset = 0
@@ -368,3 +393,7 @@ offset_right = 1093.0
 offset_bottom = 568.0
 grow_horizontal = 0
 grow_vertical = 1
+
+[connection signal="cards_changed" from="P1/Hand" to="Hand" method="_on_hand_cards_changed"]
+[connection signal="mouse_entered" from="Hand" to="Hand" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Hand" to="Hand" method="_on_mouse_exited"]
