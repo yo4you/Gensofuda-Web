@@ -9,9 +9,6 @@ signal cards_changed
 var mouse_hover 
 var drag_start = Vector2.ZERO
 
-
-
-
 func Update():
 	var i = 0
 	for i_card in Cards:
@@ -41,21 +38,17 @@ func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> voi
 	if event is InputEventMouseButton and event.button_index and event.button_index == MOUSE_BUTTON_LEFT:
 		drag_start = get_viewport().get_mouse_position()
 		if event.is_released() and menu:
-			
 			if CardManager.Hover.slot and CardManager.Hover.slot != self:
 				if CardManager.Hover.slot.get_parent().name == "board":
 					CardManager.Instance.Move(CardManager.Hover.slot, self)
 				else:
-					CardManager.Instance.Move(CardManager.Hover.slot, self, 1)
+					CardManager.Instance.Move(CardManager.Hover.slot, self, 1, CardManager.Hover.index)
 			elif drag_start != Vector2.ZERO :
 					menu.set_position(get_viewport().get_mouse_position())
 					menu.show()
 					menu.Show(self)
 			CardManager.Hover.Stop()
 			drag_start = Vector2.ZERO
-
-
-
 	# rmb pressed
 	if (Cards):
 		if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_RIGHT and event.is_pressed() and menu:
@@ -67,7 +60,6 @@ func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> voi
 func _process(_delta: float) -> void:
 	if not mouse_hover:
 		return
-	var man : CardManager = get_tree().current_scene 
 	
 	if drag_start != Vector2.ZERO and drag_start.distance_to(get_viewport().get_mouse_position()) > 10  and len(Cards):
 		CardManager.Hover.show()
@@ -96,11 +88,11 @@ func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("Rotate"):
 		CardManager.Instance.Turn(self)
 	if Input.is_action_just_pressed("Search"):
-		man.Search(self)
+		CardManager.Instance.Search(self)
 	if Input.is_action_just_pressed("Shuffle"):
-		man.Search(self)
+		CardManager.Instance.Search(self)
 	if Input.is_action_just_pressed("Populate"):
-		man.Populate(self)
+		CardManager.Instance.Populate(self)
 
 func _on_mouse_entered() -> void:
 	mouse_hover = true

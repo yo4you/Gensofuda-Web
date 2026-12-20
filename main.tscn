@@ -395,5 +395,6 @@ grow_horizontal = 0
 grow_vertical = 1
 
 [connection signal="cards_changed" from="P1/Hand" to="Hand" method="_on_hand_cards_changed"]
+[connection signal="gui_input" from="Hand" to="Hand" method="_on_gui_input"]
 [connection signal="mouse_entered" from="Hand" to="Hand" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="Hand" to="Hand" method="_on_mouse_exited"]
