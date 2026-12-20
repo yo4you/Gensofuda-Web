@@ -5,6 +5,7 @@ extends Sprite2D
 
 var FaceUp = true
 var Rotation = 0
+var Option = false
 
 func Flip():
 	FaceUp = not FaceUp

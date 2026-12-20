@@ -11,7 +11,9 @@
 [ext_resource type="Script" uid="uid://cvocxosh62kud" path="res://scripts/CardMenu.gd" id="9_kek77"]
 [ext_resource type="PackedScene" uid="uid://dpn1p5xjnmcwb" path="res://spirit_slot.tscn" id="9_ycdy4"]
 [ext_resource type="PackedScene" uid="uid://cj60le41alfwp" path="res://PopMenu.tscn" id="10_dg77c"]
+[ext_resource type="Texture2D" uid="uid://d3eyg6weidtvc" path="res://cards/spell/Brilliance [Rainbow Brilliance Palm] [Amulet Spell Card].png" id="10_w48qg"]
 [ext_resource type="PackedScene" uid="uid://cbsj7vxnyta5p" path="res://HP.tscn" id="10_ycdy4"]
+[ext_resource type="Script" uid="uid://cimhci5gy4rn0" path="res://Hover.gd" id="11_vivmo"]
 [ext_resource type="Texture2D" uid="uid://bu01rc5yfj4hx" path="res://cards/ex/A.K.A. Manto [Sin Doll].png" id="12_ycdy4"]
 
 [node name="Main" type="Node2D" unique_id=1049606065]
@@ -184,6 +186,14 @@ scale = Vector2(0.714056, 0.714056)
 [node name="spirit_11" parent="P1" unique_id=1028704979 instance=ExtResource("9_ycdy4")]
 position = Vector2(541.25446, 332.7501)
 scale = Vector2(0.714056, 0.714056)
+
+[node name="Hover" type="Sprite2D" parent="." unique_id=636133483]
+visible = false
+modulate = Color(0.48235294, 1, 1, 0.5058824)
+position = Vector2(51.99997, -59.999992)
+scale = Vector2(0.14490736, 0.14490736)
+texture = ExtResource("10_w48qg")
+script = ExtResource("11_vivmo")
 
 [node name="P2" type="Node2D" parent="." unique_id=1897343917]
 position = Vector2(352, 81.99999)

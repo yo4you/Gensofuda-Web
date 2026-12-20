@@ -7,6 +7,7 @@ class_name CardSlot
 @onready var OZ = $"../../P1/oz"
 @onready var hand = $"../../P1/Hand"
 @onready var Preview = $"../../Control/Preview"
+@onready var Hover = $"../../Hover"
 
 var mouse_hover 
 var drag_start = Vector2.ZERO
@@ -22,22 +23,39 @@ func Update():
 			i += 1
 		i_card.global_position = global_position + Vector2(0, i * 2)
 
-func AddCard(card):
-	add_child(card)
+func AddCard(card : Card):
+	if get_parent().name != "board":
+		card.Option = false
+	if card.get_parent() :
+		card.reparent(self)
+	else :
+		add_child(card)
 	Cards.append(card)
 	Update()
 
 func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> void:
 	var menu = $"../../Control/menu"
+	var man : CardManager = get_tree().current_scene 
+
 	# lmb pressed
-	if event is InputEventMouseButton and event.button_index:
+	if event is InputEventMouseButton and event.button_index and event.button_index == MOUSE_BUTTON_LEFT:
 		drag_start = get_viewport().get_mouse_position()
-	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.is_released() and menu:
-		if drag_start != Vector2.ZERO :
-			menu.set_position(get_viewport().get_mouse_position())
-			menu.show()
-			menu.Show(self)
-		drag_start = Vector2.ZERO
+		if event.is_released() and menu:
+			
+			if Hover.slot and Hover.slot != self:
+				if Hover.slot.get_parent().name == "board":
+					man.Move(Hover.slot, self)
+				else:
+					man.Move(Hover.slot, self, 1)
+			elif drag_start != Vector2.ZERO :
+					menu.set_position(get_viewport().get_mouse_position())
+					menu.show()
+					menu.Show(self)
+			Hover.Stop()
+			drag_start = Vector2.ZERO
+
+
+
 	# rmb pressed
 	if (Cards):
 		if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_RIGHT and event.is_pressed() and menu:
@@ -50,7 +68,13 @@ func _process(_delta: float) -> void:
 	if not mouse_hover:
 		return
 	var man : CardManager = get_tree().current_scene 
-
+	
+	if drag_start != Vector2.ZERO and drag_start.distance_to(get_viewport().get_mouse_position()) > 10:
+		Hover.show()
+		Hover.slot = self
+		Hover.texture = Cards[-1].texture
+		drag_start = Vector2.ZERO
+		
 	if Input.is_action_pressed("Focus") and len(Cards):
 		Preview.show()
 		Preview.texture = Cards[-1] .texture

@@ -5,8 +5,8 @@ extends ItemList
 
 @export var isSpell : bool
 @export var isEx : bool
-
 @export var PrefabCard : PackedScene
+
 var slot : CardSlot
 
 var spell_cards = [
@@ -182,7 +182,7 @@ func _on_item_selected(index: int) -> void:
 	var newcard : Card = PrefabCard.instantiate()
 	newcard.set("texture", get_item_icon(index))
 	new_cards.append(newcard)
-	man.AddCard(slot, new_cards)
+	man.AddCards(slot, new_cards)
 	Preview.hide()
 	hide()
 
