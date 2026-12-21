@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://do5klu52mrsm3"]
+
+[ext_resource type="Texture2D" uid="uid://ikuo2dm83h4y" path="res://cards/dolls/Diamond_Snowball_[Gear_Doll].png" id="1_6s0bp"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_bqogm"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_cq1cc"]
+
+[node name="Diamond_Snowball_[Gear_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_6s0bp")
+script = ExtResource("2_bqogm")
+Backside = ExtResource("3_cq1cc")

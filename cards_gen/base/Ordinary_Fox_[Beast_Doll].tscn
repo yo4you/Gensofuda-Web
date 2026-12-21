@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cgj56ckvm4lcy"]
+
+[ext_resource type="Texture2D" uid="uid://bdfuu6t6w0uur" path="res://cards/dolls/Ordinary_Fox_[Beast_Doll].png" id="1_qrc2n"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_nhaa4"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_4i3xw"]
+
+[node name="Ordinary_Fox_[Beast_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_qrc2n")
+script = ExtResource("2_nhaa4")
+Backside = ExtResource("3_4i3xw")

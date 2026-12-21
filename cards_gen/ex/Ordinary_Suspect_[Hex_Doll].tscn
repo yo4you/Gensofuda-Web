@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dey8vs67mc8rc"]
+
+[ext_resource type="Texture2D" uid="uid://dvg5x0kk7k8xy" path="res://cards/ex/Ordinary_Suspect_[Hex_Doll].png" id="1_mkntr"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_s6g8a"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_p6o8y"]
+
+[node name="Ordinary_Suspect_[Hex_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_mkntr")
+script = ExtResource("2_s6g8a")
+Backside = ExtResource("3_p6o8y")

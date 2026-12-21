@@ -10,13 +10,13 @@
 [ext_resource type="PackedScene" uid="uid://b82f2vfqgo0d7" path="res://oz.tscn" id="7_efxa6"]
 [ext_resource type="Script" uid="uid://cvocxosh62kud" path="res://scripts/CardMenu.gd" id="9_kek77"]
 [ext_resource type="PackedScene" uid="uid://dpn1p5xjnmcwb" path="res://spirit_slot.tscn" id="9_ycdy4"]
+[ext_resource type="Texture2D" uid="uid://drbpao7vc67ci" path="res://cards/ex/Curious_Salesman_[Sin_Doll].png" id="10_cegan"]
 [ext_resource type="PackedScene" uid="uid://cj60le41alfwp" path="res://PopMenu.tscn" id="10_dg77c"]
-[ext_resource type="Texture2D" uid="uid://d3eyg6weidtvc" path="res://cards/spell/Brilliance [Rainbow Brilliance Palm] [Amulet Spell Card].png" id="10_w48qg"]
 [ext_resource type="PackedScene" uid="uid://cbsj7vxnyta5p" path="res://HP.tscn" id="10_ycdy4"]
 [ext_resource type="Script" uid="uid://cimhci5gy4rn0" path="res://scripts/Hover.gd" id="11_vivmo"]
 [ext_resource type="Script" uid="uid://dwbxli6rmdxpr" path="res://scripts/Hand.gd" id="12_yaehf"]
-[ext_resource type="Texture2D" uid="uid://bu01rc5yfj4hx" path="res://cards/ex/A.K.A. Manto [Sin Doll].png" id="12_ycdy4"]
 [ext_resource type="PackedScene" uid="uid://5fbwp7250hjs" path="res://card_texture.tscn" id="13_074og"]
+[ext_resource type="Texture2D" uid="uid://cc1wkjfnsm7y7" path="res://cards/ex/Titaniam_Ally_[Gear_Doll].png" id="14_82xsv"]
 [ext_resource type="PackedScene" uid="uid://cx6yi82khdl4b" path="res://card.tscn" id="14_cegan"]
 [ext_resource type="Script" uid="uid://bs7hor3i853mg" path="res://SearchMenu.gd" id="16_cegan"]
 
@@ -196,7 +196,7 @@ visible = false
 modulate = Color(0.48235294, 1, 1, 0.5058824)
 position = Vector2(51.99997, -59.999992)
 scale = Vector2(0.14490736, 0.14490736)
-texture = ExtResource("10_w48qg")
+texture = ExtResource("10_cegan")
 script = ExtResource("11_vivmo")
 
 [node name="P2" type="Node2D" parent="." unique_id=1897343917]
@@ -329,7 +329,7 @@ offset_bottom = 304.0
 visible = false
 position = Vector2(32, 26.999998)
 scale = Vector2(0.9444444, 0.96153843)
-texture = ExtResource("12_ycdy4")
+texture = ExtResource("14_82xsv")
 centered = false
 
 [node name="ItemListSC" parent="Control" unique_id=1911449053 instance=ExtResource("10_dg77c")]
@@ -344,6 +344,7 @@ offset_right = 1121.0
 offset_bottom = 562.0
 grow_horizontal = 0
 grow_vertical = 1
+isSpell = true
 
 [node name="ItemListEX" parent="Control" unique_id=1993328723 instance=ExtResource("10_dg77c")]
 z_index = 6
@@ -357,6 +358,7 @@ offset_right = 1106.0
 offset_bottom = 568.0
 grow_horizontal = 0
 grow_vertical = 1
+isEx = true
 
 [node name="ItemList" parent="Control" unique_id=356418553 instance=ExtResource("10_dg77c")]
 z_index = 6

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://crr47w76p77do"]
+
+[ext_resource type="Texture2D" uid="uid://dgadsj2w0so0g" path="res://cards/ex/7-Colored_Puppet_Goliath_[Gear_Doll].png" id="1_ulpmj"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_jvosd"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_p5160"]
+
+[node name="7-Colored_Puppet_Goliath_[Gear_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_ulpmj")
+script = ExtResource("2_jvosd")
+Backside = ExtResource("3_p5160")

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c3px8rghcqukd"]
+
+[ext_resource type="Texture2D" uid="uid://b57ew12huq7g4" path="res://cards/dolls/Grimoire_Keeper_Cutie_[Hex_Doll].png" id="1_hyfgg"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_rok30"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_137dm"]
+
+[node name="Grimoire_Keeper_Cutie_[Hex_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_hyfgg")
+script = ExtResource("2_rok30")
+Backside = ExtResource("3_137dm")

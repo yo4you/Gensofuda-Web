@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://5fbwp7250hjs"]
 
-[ext_resource type="Texture2D" uid="uid://pkyguco8uovj" path="res://cards/dolls/7-Colored Grimoire [Skill Curio].png" id="1_2ira8"]
+[ext_resource type="Texture2D" uid="uid://drbpao7vc67ci" path="res://cards/ex/Curious_Salesman_[Sin_Doll].png" id="1_rj4yb"]
 [ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_rj4yb"]
 [ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_amf68"]
 
 [node name="CardTexture" type="TextureRect" unique_id=309259694]
 size_flags_horizontal = 3
 offset_transform_enabled = true
-texture = ExtResource("1_2ira8")
+texture = ExtResource("1_rj4yb")
 expand_mode = 3
 stretch_mode = 4
 script = ExtResource("2_rj4yb")

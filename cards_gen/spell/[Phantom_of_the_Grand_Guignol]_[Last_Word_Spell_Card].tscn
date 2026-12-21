@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bl74w40euklw6"]
+
+[ext_resource type="Texture2D" uid="uid://yjr5hcvkb8wg" path="res://cards/spell/[Phantom_of_the_Grand_Guignol]_[Last_Word_Spell_Card].png" id="1_dwdac"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_d5oiu"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_mpisq"]
+
+[node name="[Phantom_of_the_Grand_Guignol]_[Last_Word_Spell_Card]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_dwdac")
+script = ExtResource("2_d5oiu")
+Backside = ExtResource("3_mpisq")

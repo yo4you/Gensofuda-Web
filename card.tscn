@@ -1,12 +1,11 @@
 [gd_scene format=3 uid="uid://cx6yi82khdl4b"]
 
+[ext_resource type="Texture2D" uid="uid://drbpao7vc67ci" path="res://exports/cards/ex/Curious_Salesman_[Sin_Doll].png" id="1_q5obu"]
 [ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_rjlel"]
-[ext_resource type="Image" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_q5obu"]
-
-[sub_resource type="ImageTexture" id="ImageTexture_h1yon"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_q5obu"]
 
 [node name="Card" type="Sprite2D" unique_id=697532299]
 scale = Vector2(0.1, 0.1)
-texture = SubResource("ImageTexture_h1yon")
+texture = ExtResource("1_q5obu")
 script = ExtResource("2_rjlel")
 Backside = ExtResource("3_q5obu")

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://i4el8g2otmxy"]
+
+[ext_resource type="Texture2D" uid="uid://b0wf8i3j11isg" path="res://cards/spell/Star_Sign_[Shooting_Sapphire]_[Amulet_Spell_Card].png" id="1_bjffj"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_xmgrc"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_xet5v"]
+
+[node name="Star_Sign_[Shooting_Sapphire]_[Amulet_Spell_Card]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_bjffj")
+script = ExtResource("2_xmgrc")
+Backside = ExtResource("3_xet5v")

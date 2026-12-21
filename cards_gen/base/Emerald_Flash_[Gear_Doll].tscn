@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bf1cyebfet6py"]
+
+[ext_resource type="Texture2D" uid="uid://k4b4psvppigu" path="res://cards/dolls/Emerald_Flash_[Gear_Doll].png" id="1_kpldq"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_30624"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_dfsth"]
+
+[node name="Emerald_Flash_[Gear_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_kpldq")
+script = ExtResource("2_30624")
+Backside = ExtResource("3_dfsth")

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cow7ltairafwt"]
+
+[ext_resource type="Texture2D" uid="uid://bxmkvseatj8qy" path="res://cards/dolls/Amber_Siren_[Gear_Doll].png" id="1_ivgnn"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_8cfma"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_g3xar"]
+
+[node name="Amber_Siren_[Gear_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_ivgnn")
+script = ExtResource("2_8cfma")
+Backside = ExtResource("3_g3xar")

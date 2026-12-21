@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bpjoenvsdq1vg"]
+
+[ext_resource type="Texture2D" uid="uid://cajdnm2kas5cg" path="res://cards/dolls/Titaniam_Engineer_Chrysalis_[Gear_Doll].png" id="1_x4b53"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_wngbt"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_kah3n"]
+
+[node name="Titaniam_Engineer_Chrysalis_[Gear_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_x4b53")
+script = ExtResource("2_wngbt")
+Backside = ExtResource("3_kah3n")

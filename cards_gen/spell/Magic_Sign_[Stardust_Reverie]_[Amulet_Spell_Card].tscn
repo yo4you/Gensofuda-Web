@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://d0s22ugimjvcs"]
+
+[ext_resource type="Texture2D" uid="uid://bp44ij3rgsqo6" path="res://cards/spell/Magic_Sign_[Stardust_Reverie]_[Amulet_Spell_Card].png" id="1_0plr7"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_s38h6"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_6e63c"]
+
+[node name="Magic_Sign_[Stardust_Reverie]_[Amulet_Spell_Card]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_0plr7")
+script = ExtResource("2_s38h6")
+Backside = ExtResource("3_6e63c")

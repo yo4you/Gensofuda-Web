@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c78h5bi8issua"]
+
+[ext_resource type="Texture2D" uid="uid://bij4w6imson31" path="res://cards/spell/Strike_Sign_[Dapeng_Fist]_[Amulet_Spell_Card_=].png" id="1_igunc"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_h5x1t"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_8iv0l"]
+
+[node name="Strike_Sign_[Dapeng_Fist]_[Amulet_Spell_Card_=]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_igunc")
+script = ExtResource("2_h5x1t")
+Backside = ExtResource("3_8iv0l")

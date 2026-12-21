@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dt4ohmwlwg23f"]
+
+[ext_resource type="Texture2D" uid="uid://srbhdmt3e4yo" path="res://cards/ex/Hakurei_Miko_Alter_[Prayer_Doll].png" id="1_p4402"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_venqw"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_koeed"]
+
+[node name="Hakurei_Miko_Alter_[Prayer_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_p4402")
+script = ExtResource("2_venqw")
+Backside = ExtResource("3_koeed")

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cmyhk5q28trxj"]
+
+[ext_resource type="Texture2D" uid="uid://cjig42bebry4b" path="res://cards/ex/Earthly_Miraculous_Maiden_[Prayer_Doll].png" id="1_x0ejt"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_2kvov"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_ih44s"]
+
+[node name="Earthly_Miraculous_Maiden_[Prayer_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_x0ejt")
+script = ExtResource("2_2kvov")
+Backside = ExtResource("3_ih44s")

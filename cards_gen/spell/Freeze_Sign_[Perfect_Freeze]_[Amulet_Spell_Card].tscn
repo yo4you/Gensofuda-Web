@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://xth7rnpyk3q1"]
+
+[ext_resource type="Texture2D" uid="uid://13lss4l426oi" path="res://cards/spell/Freeze_Sign_[Perfect_Freeze]_[Amulet_Spell_Card].png" id="1_3kcdh"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_vo3ul"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_pnwnk"]
+
+[node name="Freeze_Sign_[Perfect_Freeze]_[Amulet_Spell_Card]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_3kcdh")
+script = ExtResource("2_vo3ul")
+Backside = ExtResource("3_pnwnk")

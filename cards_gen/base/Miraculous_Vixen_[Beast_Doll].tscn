@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://chd6p0hsb2joy"]
+
+[ext_resource type="Texture2D" uid="uid://cpryk8pbe1uk8" path="res://cards/dolls/Miraculous_Vixen_[Beast_Doll].png" id="1_j36mh"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_qkuka"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_fhwgb"]
+
+[node name="Miraculous_Vixen_[Beast_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_j36mh")
+script = ExtResource("2_qkuka")
+Backside = ExtResource("3_fhwgb")

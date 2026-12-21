@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://d01iu2wsovuyn"]
+
+[ext_resource type="Texture2D" uid="uid://fp08phqtk6gt" path="res://cards/dolls/Miraculous_Sense_[Ability_Trick_Curio].png" id="1_3hdqa"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_w0qel"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://exports/cards/meta/card_back.png" id="3_j8w6t"]
+
+[node name="Miraculous_Sense_[Ability_Trick_Curio]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_3hdqa")
+script = ExtResource("2_w0qel")
+Backside = ExtResource("3_j8w6t")
