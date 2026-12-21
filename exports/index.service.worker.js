@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797854359|6605389921';
+const CACHE_VERSION = '1797895624|40538167323';
 /** @type {string} */
 const CACHE_PREFIX = 'gesnofuda_web-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
