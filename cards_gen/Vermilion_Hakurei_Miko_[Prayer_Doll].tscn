@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bvnbnm5hd7eq5"]
+
+[ext_resource type="Texture2D" uid="uid://kktqfuyu8qqd" path="res://cards/ex/Vermilion_Hakurei_Miko_[Prayer_Doll].png" id="1_erfvx"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_d3d1p"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_hquob"]
+
+[node name="Vermilion_Hakurei_Miko_[Prayer_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_erfvx")
+script = ExtResource("2_d3d1p")
+Backside = ExtResource("3_hquob")
+ID = 1033

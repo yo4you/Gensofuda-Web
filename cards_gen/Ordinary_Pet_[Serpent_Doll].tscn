@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://d15jdgd170owx"]
+
+[ext_resource type="Texture2D" uid="uid://dem3txv1r65wv" path="res://cards/dolls/Ordinary_Pet_[Serpent_Doll].png" id="1_jbjhl"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_f875r"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_l8uuu"]
+
+[node name="Ordinary_Pet_[Serpent_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_jbjhl")
+script = ExtResource("2_f875r")
+Backside = ExtResource("3_l8uuu")
+ID = 2059

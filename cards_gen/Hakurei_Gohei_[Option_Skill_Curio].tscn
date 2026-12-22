@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b2s2n3ppjcnij"]
+
+[ext_resource type="Texture2D" uid="uid://h2txw67wilnk" path="res://cards/dolls/Hakurei_Gohei_[Option_Skill_Curio].png" id="1_2b7wa"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_507ku"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_0oull"]
+
+[node name="Hakurei_Gohei_[Option_Skill_Curio]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_2b7wa")
+script = ExtResource("2_507ku")
+Backside = ExtResource("3_0oull")
+Option = true
+ID = 2030

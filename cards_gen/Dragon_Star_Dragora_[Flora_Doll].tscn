@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c7akdnsbv7n45"]
+
+[ext_resource type="Texture2D" uid="uid://bdd53q32tfdha" path="res://cards/dolls/Dragon_Star_Dragora_[Flora_Doll].png" id="1_pdyjg"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_021lg"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_yrbcs"]
+
+[node name="Dragon_Star_Dragora_[Flora_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_pdyjg")
+script = ExtResource("2_021lg")
+Backside = ExtResource("3_yrbcs")
+ID = 2014

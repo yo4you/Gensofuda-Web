@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://0kodi4qu4luj"]
+
+[ext_resource type="Texture2D" uid="uid://cgm57c48ss5u5" path="res://cards/dolls/Miraculous_Snake_[Serpent_Doll].png" id="1_hb6cq"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_jssxa"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_n683m"]
+
+[node name="Miraculous_Snake_[Serpent_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_hb6cq")
+script = ExtResource("2_jssxa")
+Backside = ExtResource("3_n683m")
+ID = 2047

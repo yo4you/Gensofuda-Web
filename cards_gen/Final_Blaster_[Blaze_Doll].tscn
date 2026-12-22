@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://plp4b2q1sx76"]
+
+[ext_resource type="Texture2D" uid="uid://ctkaknlt5eyrh" path="res://cards/ex/Final_Blaster_[Blaze_Doll].png" id="1_omd5x"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_t5dro"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_fi407"]
+
+[node name="Final_Blaster_[Blaze_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_omd5x")
+script = ExtResource("2_t5dro")
+Backside = ExtResource("3_fi407")
+ID = 1011

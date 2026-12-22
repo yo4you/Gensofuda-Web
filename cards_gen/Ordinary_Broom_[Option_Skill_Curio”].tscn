@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dxbagxgc402nn"]
+
+[ext_resource type="Texture2D" uid="uid://c6kj68a0jxcxk" path="res://cards/ex/Ordinary_Broom_[Option_Skill_Curio”].png" id="1_pfyeo"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_41q1k"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_prgbf"]
+
+[node name="Ordinary_Broom_[Option_Skill_Curio”]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_pfyeo")
+script = ExtResource("2_41q1k")
+Backside = ExtResource("3_prgbf")
+Option = true
+ID = 1023

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://lbl5lrtigbdh"]
+
+[ext_resource type="Texture2D" uid="uid://d3bm8vlxefbqy" path="res://cards/ex/Oni_Crasher_[Fighter_Doll].png" id="1_q3iur"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_gv0lb"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_1opv4"]
+
+[node name="Oni_Crasher_[Fighter_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_q3iur")
+script = ExtResource("2_gv0lb")
+Backside = ExtResource("3_1opv4")
+ID = 1021

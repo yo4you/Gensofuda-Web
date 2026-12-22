@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bt47fk71xbi8x"]
+
+[ext_resource type="Texture2D" uid="uid://dy312m5ogb4kq" path="res://cards/ex/Heavenly_Miraculous_Maiden_[Prayer_Doll].png" id="1_5ebsv"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_774eg"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_nglho"]
+
+[node name="Heavenly_Miraculous_Maiden_[Prayer_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_5ebsv")
+script = ExtResource("2_774eg")
+Backside = ExtResource("3_nglho")
+ID = 1016

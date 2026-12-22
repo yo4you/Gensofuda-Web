@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dt8wbhc4k1uqk"]
+
+[ext_resource type="Texture2D" uid="uid://bdwrxch48yujq" path="res://cards/dolls/7-Colored_Puppet_BLK_[Gear_Doll].png" id="1_4oy6s"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_cp881"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_fhlyu"]
+
+[node name="7-Colored_Puppet_BLK_[Gear_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_4oy6s")
+script = ExtResource("2_cp881")
+Backside = ExtResource("3_fhlyu")
+ID = 2003

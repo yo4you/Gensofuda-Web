@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://de8vsl8ub71iq"]
+
+[ext_resource type="Texture2D" uid="uid://bu01rc5yfj4hx" path="res://cards/ex/AKA_Manto_[Sin_Doll].png" id="1_pg1d6"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_4rsau"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_gdh6a"]
+
+[node name="AKA_Manto_[Sin_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_pg1d6")
+script = ExtResource("2_4rsau")
+Backside = ExtResource("3_gdh6a")
+ID = 1005

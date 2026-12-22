@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b8ma52l25pn1g"]
+
+[ext_resource type="Texture2D" uid="uid://d1lylr6t3vu6a" path="res://cards/spell/Spread_Sign_[Invisible_Full_Moon]_[Amulet_Spell_Card].png" id="1_lguei"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_ejdnv"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_ospj0"]
+
+[node name="Spread_Sign_[Invisible_Full_Moon]_[Amulet_Spell_Card]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_lguei")
+script = ExtResource("2_ejdnv")
+Backside = ExtResource("3_ospj0")
+ID = 23

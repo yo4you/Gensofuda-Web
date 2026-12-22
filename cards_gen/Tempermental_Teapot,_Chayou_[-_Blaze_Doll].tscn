@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dejbu3q722nnd"]
+
+[ext_resource type="Texture2D" uid="uid://b7b3yixluqk0" path="res://cards/ex/Tempermental_Teapot,_Chayou_[-_Blaze_Doll].png" id="1_7hp1p"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_17i1h"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_3hi5a"]
+
+[node name="Tempermental_Teapot,_Chayou_[-_Blaze_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_7hp1p")
+script = ExtResource("2_17i1h")
+Backside = ExtResource("3_3hi5a")
+ID = 1029

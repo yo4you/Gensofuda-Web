@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ce24aoltrdvxb"]
+
+[ext_resource type="Texture2D" uid="uid://bse6m5aaftcf0" path="res://cards/dolls/7-Colored_Saber_[Option_Skill_Curio].png" id="1_ojrpj"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_mu5vw"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_27h8c"]
+
+[node name="7-Colored_Saber_[Option_Skill_Curio]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_ojrpj")
+script = ExtResource("2_mu5vw")
+Backside = ExtResource("3_27h8c")
+ID = 2006

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://8lo08vuh4nkf"]
+
+[ext_resource type="Texture2D" uid="uid://cmormgdbs1p2g" path="res://cards/spell/Treasure_Sign_[Yin-Yang_Orb]_ol_[Amulet_Spell_Card].png" id="1_jhw8c"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_u1hdd"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_mpmrs"]
+
+[node name="Treasure_Sign_[Yin-Yang_Orb]_ol_[Amulet_Spell_Card]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_jhw8c")
+script = ExtResource("2_u1hdd")
+Backside = ExtResource("3_mpmrs")
+ID = 27

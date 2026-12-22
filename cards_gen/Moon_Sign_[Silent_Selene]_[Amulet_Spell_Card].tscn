@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://e3xdvnslk7ju"]
+
+[ext_resource type="Texture2D" uid="uid://d3yn8363nq5hb" path="res://cards/spell/Moon_Sign_[Silent_Selene]_[Amulet_Spell_Card].png" id="1_j6dv7"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_dkke2"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_585y2"]
+
+[node name="Moon_Sign_[Silent_Selene]_[Amulet_Spell_Card]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_j6dv7")
+script = ExtResource("2_dkke2")
+Backside = ExtResource("3_585y2")
+ID = 16

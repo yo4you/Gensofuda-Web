@@ -53,64 +53,64 @@ position = Vector2(226.35576, 6)
 position = Vector2(302.75977, 6)
 
 [node name="CardSlot10" parent="board" unique_id=591391047 instance=ExtResource("2_0xm2m")]
-position = Vector2(22.13573, 71)
+position = Vector2(22.13573, 81.40238)
 
 [node name="CardSlot11" parent="board" unique_id=291158726 instance=ExtResource("2_0xm2m")]
-position = Vector2(87.82888, 71)
+position = Vector2(87.82888, 81.40238)
 
 [node name="CardSlot12" parent="board" unique_id=10272686 instance=ExtResource("2_0xm2m")]
-position = Vector2(158.52043, 71)
+position = Vector2(159.23448, 81.40238)
 
 [node name="CardSlot13" parent="board" unique_id=90734263 instance=ExtResource("2_0xm2m")]
-position = Vector2(226.35576, 71)
+position = Vector2(226.35576, 81.40238)
 
 [node name="CardSlot14" parent="board" unique_id=702091617 instance=ExtResource("2_0xm2m")]
-position = Vector2(302.75977, 71)
+position = Vector2(302.75977, 81.40238)
 
 [node name="CardSlot20" parent="board" unique_id=1501951920 instance=ExtResource("2_0xm2m")]
-position = Vector2(22.13573, 136)
+position = Vector2(22.13573, 157.80637)
 
 [node name="CardSlot21" parent="board" unique_id=2035374945 instance=ExtResource("2_0xm2m")]
-position = Vector2(87.82888, 136)
+position = Vector2(87.82888, 157.80637)
 
 [node name="CardSlot22" parent="board" unique_id=1549439253 instance=ExtResource("2_0xm2m")]
-position = Vector2(158.52043, 137)
+position = Vector2(158.52043, 158.80637)
 
 [node name="CardSlot23" parent="board" unique_id=235230955 instance=ExtResource("2_0xm2m")]
-position = Vector2(226.35576, 137)
+position = Vector2(226.35576, 158.80637)
 
 [node name="CardSlot24" parent="board" unique_id=2021574512 instance=ExtResource("2_0xm2m")]
-position = Vector2(302.75977, 137)
+position = Vector2(302.75977, 158.80637)
 
 [node name="CardSlot30" parent="board" unique_id=773441877 instance=ExtResource("2_0xm2m")]
-position = Vector2(22.13573, 202)
+position = Vector2(22.13573, 237.35254)
 
 [node name="CardSlot31" parent="board" unique_id=1865265143 instance=ExtResource("2_0xm2m")]
-position = Vector2(87.82888, 201)
+position = Vector2(87.82888, 236.35254)
 
 [node name="CardSlot32" parent="board" unique_id=502234923 instance=ExtResource("2_0xm2m")]
-position = Vector2(158.52043, 202)
+position = Vector2(158.52043, 237.35254)
 
 [node name="CardSlot33" parent="board" unique_id=263723242 instance=ExtResource("2_0xm2m")]
-position = Vector2(226.35576, 202)
+position = Vector2(226.35576, 237.35254)
 
 [node name="CardSlot34" parent="board" unique_id=208721207 instance=ExtResource("2_0xm2m")]
-position = Vector2(302.75977, 202)
+position = Vector2(302.75977, 237.35254)
 
 [node name="CardSlot40" parent="board" unique_id=534846012 instance=ExtResource("2_0xm2m")]
-position = Vector2(22.13573, 267)
+position = Vector2(22.13573, 315.61276)
 
 [node name="CardSlot41" parent="board" unique_id=921360428 instance=ExtResource("2_0xm2m")]
-position = Vector2(87.82888, 267)
+position = Vector2(87.82888, 315.61276)
 
 [node name="CardSlot42" parent="board" unique_id=1852761414 instance=ExtResource("2_0xm2m")]
-position = Vector2(158.52043, 268)
+position = Vector2(158.52043, 316.61276)
 
 [node name="CardSlot43" parent="board" unique_id=1204137688 instance=ExtResource("2_0xm2m")]
-position = Vector2(226.35576, 268)
+position = Vector2(226.35576, 316.61276)
 
 [node name="CardSlot44" parent="board" unique_id=374544881 instance=ExtResource("2_0xm2m")]
-position = Vector2(302.75977, 268)
+position = Vector2(302.75977, 316.61276)
 
 [node name="P1" type="Node2D" parent="." unique_id=1109558521]
 position = Vector2(348, 71)
@@ -333,6 +333,7 @@ texture = ExtResource("14_82xsv")
 centered = false
 
 [node name="ItemListSC" parent="Control" unique_id=1911449053 instance=ExtResource("10_dg77c")]
+visible = false
 z_index = 6
 layout_mode = 1
 anchors_preset = 1
@@ -344,9 +345,9 @@ offset_right = 1121.0
 offset_bottom = 562.0
 grow_horizontal = 0
 grow_vertical = 1
-isSpell = true
 
 [node name="ItemListEX" parent="Control" unique_id=1993328723 instance=ExtResource("10_dg77c")]
+visible = false
 z_index = 6
 layout_mode = 1
 anchors_preset = 1
@@ -358,9 +359,9 @@ offset_right = 1106.0
 offset_bottom = 568.0
 grow_horizontal = 0
 grow_vertical = 1
-isEx = true
 
 [node name="ItemList" parent="Control" unique_id=356418553 instance=ExtResource("10_dg77c")]
+visible = false
 z_index = 6
 layout_mode = 1
 anchors_preset = 1

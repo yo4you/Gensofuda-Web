@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dbbk613yy05m8"]
+
+[ext_resource type="Texture2D" uid="uid://dxmss3yrpaa5g" path="res://cards/dolls/Jet_Shadow_[Gear_Doll].png" id="1_bc0tk"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_e7v2b"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_xay0q"]
+
+[node name="Jet_Shadow_[Gear_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_bc0tk")
+script = ExtResource("2_e7v2b")
+Backside = ExtResource("3_xay0q")
+ID = 2040

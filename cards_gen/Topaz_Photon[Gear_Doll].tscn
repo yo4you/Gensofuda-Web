@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bh0st6vj8qvg3"]
+
+[ext_resource type="Texture2D" uid="uid://6be0d22lph4" path="res://cards/dolls/Topaz_Photon[Gear_Doll].png" id="1_4vk6h"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_xigo6"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_fr63t"]
+
+[node name="Topaz_Photon[Gear_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_4vk6h")
+script = ExtResource("2_xigo6")
+Backside = ExtResource("3_fr63t")
+ID = 2077

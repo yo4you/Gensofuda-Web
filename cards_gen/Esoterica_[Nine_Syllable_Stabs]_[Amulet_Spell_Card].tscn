@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b1rakpbyg8neh"]
+
+[ext_resource type="Texture2D" uid="uid://c03m74jm7g3yw" path="res://cards/spell/Esoterica_[Nine_Syllable_Stabs]_[Amulet_Spell_Card].png" id="1_u6uxf"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_govuy"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_vkfvm"]
+
+[node name="Esoterica_[Nine_Syllable_Stabs]_[Amulet_Spell_Card]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_u6uxf")
+script = ExtResource("2_govuy")
+Backside = ExtResource("3_vkfvm")
+ID = 5

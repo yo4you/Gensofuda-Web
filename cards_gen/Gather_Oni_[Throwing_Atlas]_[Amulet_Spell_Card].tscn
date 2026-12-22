@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ce5fqrfi16i3j"]
+
+[ext_resource type="Texture2D" uid="uid://dwcw8lxew4gvq" path="res://cards/spell/Gather_Oni_[Throwing_Atlas]_[Amulet_Spell_Card].png" id="1_xprqf"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_7md5v"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_dmte0"]
+
+[node name="Gather_Oni_[Throwing_Atlas]_[Amulet_Spell_Card]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_xprqf")
+script = ExtResource("2_7md5v")
+Backside = ExtResource("3_dmte0")
+ID = 8

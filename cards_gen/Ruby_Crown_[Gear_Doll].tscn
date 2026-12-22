@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://db7slkuq11hqd"]
+
+[ext_resource type="Texture2D" uid="uid://mtp7c4pdsddb" path="res://cards/dolls/Ruby_Crown_[Gear_Doll].png" id="1_tq5wr"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_su3pd"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_16uuv"]
+
+[node name="Ruby_Crown_[Gear_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_tq5wr")
+script = ExtResource("2_su3pd")
+Backside = ExtResource("3_16uuv")
+ID = 2061

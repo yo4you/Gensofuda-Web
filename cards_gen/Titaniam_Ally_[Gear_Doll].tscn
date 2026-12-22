@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://jydkwqdubyks"]
+
+[ext_resource type="Texture2D" uid="uid://cc1wkjfnsm7y7" path="res://cards/ex/Titaniam_Ally_[Gear_Doll].png" id="1_e1l4h"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_6ceyp"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_s16ac"]
+
+[node name="Titaniam_Ally_[Gear_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_e1l4h")
+script = ExtResource("2_6ceyp")
+Backside = ExtResource("3_s16ac")
+ID = 1031

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ldhuop0sayxl"]
+
+[ext_resource type="Texture2D" uid="uid://v46lylxcsmkf" path="res://cards/spell/Flickering_Light[Fatal_Flash]_[-_Amulet_Spell_Card_=].png" id="1_1qn12"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_6x8vu"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_atisu"]
+
+[node name="Flickering_Light[Fatal_Flash]_[-_Amulet_Spell_Card_=]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_1qn12")
+script = ExtResource("2_6x8vu")
+Backside = ExtResource("3_atisu")
+ID = 6

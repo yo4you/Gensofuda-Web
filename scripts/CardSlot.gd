@@ -11,10 +11,15 @@ var drag_start = Vector2.ZERO
 
 func Update():
 	var i = 0
+	var option = 0
 	for i_card in Cards:
 		if i < 6 :
-			i += 1
-		i_card.global_position = global_position + Vector2(0, i * 2)
+			if i_card.Option:
+				option += 1
+				i_card.global_position = global_position + Vector2(0, option * 15).rotated(Cards[0].rotation)
+			else :
+				i_card.global_position = global_position + Vector2(0, i * 2)
+				i += 1
 	cards_changed.emit()
 
 func RemoveCard(n):
@@ -22,13 +27,15 @@ func RemoveCard(n):
 	Update()
 	
 func AddCard(card : Card):
-	if get_parent().name != "board":
-		card.Option = false
 	if card.get_parent() :
 		card.reparent(self)
 	else :
 		add_child(card)
-	Cards.append(card)
+	if card.Option:
+		move_child(card, len(Cards.filter(func(card): return card.Option)))
+		Cards.push_front(card)
+	else:
+		Cards.append(card)
 	Update()
 
 func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> void:
@@ -49,13 +56,6 @@ func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> voi
 					menu.Show(self)
 			CardManager.Hover.Stop()
 			drag_start = Vector2.ZERO
-	# rmb pressed
-	#if (Cards):
-		#if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_RIGHT and event.is_pressed() and menu:
-			#CardManager.Preview.show()
-			#CardManager.Preview.texture = Cards[-1] .texture
-		#elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_RIGHT and event.is_released() and menu:
-			#CardManager.Preview.hide()
 
 func _process(_delta: float) -> void:
 	if not mouse_hover:
@@ -67,8 +67,22 @@ func _process(_delta: float) -> void:
 		drag_start = Vector2.ZERO
 		
 	if Input.is_action_pressed("Focus") and len(Cards):
+		var preview = Cards[-1]
+		
+		var pos = get_local_mouse_position().y
+		var opts = Cards.filter(func(card): return card.Option)
+		if len(opts) :
+			if pos > 0:
+				preview = opts[0]
+			if pos > 10 and len(opts) > 1:
+				preview = opts[1]
+			if pos > 20 and len(opts) > 2:
+				preview = opts[2]
+			if pos > 25 and len(opts) > 3:
+				preview = opts[3]
+		
 		CardManager.Preview.show()
-		CardManager.Preview.texture = Cards[-1] .texture
+		CardManager.Preview.texture = preview.texture
 	else :
 		CardManager.Preview.hide()
 

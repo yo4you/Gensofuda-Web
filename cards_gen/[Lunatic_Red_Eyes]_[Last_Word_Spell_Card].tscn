@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c27yh8exs7xwa"]
+
+[ext_resource type="Texture2D" uid="uid://uh3eq0u48gyv" path="res://cards/spell/[Lunatic_Red_Eyes]_[Last_Word_Spell_Card].png" id="1_u467m"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_031ad"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_3rv26"]
+
+[node name="[Lunatic_Red_Eyes]_[Last_Word_Spell_Card]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_u467m")
+script = ExtResource("2_031ad")
+Backside = ExtResource("3_3rv26")
+ID = 32

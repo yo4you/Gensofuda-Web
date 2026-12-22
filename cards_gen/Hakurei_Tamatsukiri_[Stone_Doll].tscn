@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dvet5algnvr72"]
+
+[ext_resource type="Texture2D" uid="uid://c0inqwxdihmkm" path="res://cards/ex/Hakurei_Tamatsukiri_[Stone_Doll].png" id="1_ug57v"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_rnobc"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_o4i0u"]
+
+[node name="Hakurei_Tamatsukiri_[Stone_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_ug57v")
+script = ExtResource("2_rnobc")
+Backside = ExtResource("3_o4i0u")
+ID = 1015

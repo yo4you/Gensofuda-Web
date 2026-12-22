@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cbc7f7mg6310u"]
+
+[ext_resource type="Texture2D" uid="uid://bik6x2kaieams" path="res://cards/ex/Three_Fairies_of_Light_[Prayer_Doll].png" id="1_u4phs"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_itinx"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_oleyf"]
+
+[node name="Three_Fairies_of_Light_[Prayer_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_u4phs")
+script = ExtResource("2_itinx")
+Backside = ExtResource("3_oleyf")
+ID = 1030

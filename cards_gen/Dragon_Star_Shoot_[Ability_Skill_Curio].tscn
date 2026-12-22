@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dn2h47r416f00"]
+
+[ext_resource type="Texture2D" uid="uid://yueftns2gv43" path="res://cards/dolls/Dragon_Star_Shoot_[Ability_Skill_Curio].png" id="1_f8qww"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_j2y4d"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_qw20j"]
+
+[node name="Dragon_Star_Shoot_[Ability_Skill_Curio]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_f8qww")
+script = ExtResource("2_j2y4d")
+Backside = ExtResource("3_qw20j")
+ID = 2018

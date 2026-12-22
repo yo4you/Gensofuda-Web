@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ck3pl8d0om1m2"]
+
+[ext_resource type="Texture2D" uid="uid://djfumhkgoofnc" path="res://cards/spell/Rainbow_Sign_[Colorful_Rainbow_Wind_Chime]_[Amulet_Spell_Card].png" id="1_dve0m"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_qt4ja"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_3y5pu"]
+
+[node name="Rainbow_Sign_[Colorful_Rainbow_Wind_Chime]_[Amulet_Spell_Card]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_dve0m")
+script = ExtResource("2_qt4ja")
+Backside = ExtResource("3_3y5pu")
+ID = 19

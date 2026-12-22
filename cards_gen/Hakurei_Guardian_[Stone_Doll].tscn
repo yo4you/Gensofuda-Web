@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://38ea0wq3d4gw"]
+
+[ext_resource type="Texture2D" uid="uid://5dkbebn80l5s" path="res://cards/dolls/Hakurei_Guardian_[Stone_Doll].png" id="1_o8858"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_8ni04"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_y3bnx"]
+
+[node name="Hakurei_Guardian_[Stone_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_o8858")
+script = ExtResource("2_8ni04")
+Backside = ExtResource("3_y3bnx")
+ID = 2031

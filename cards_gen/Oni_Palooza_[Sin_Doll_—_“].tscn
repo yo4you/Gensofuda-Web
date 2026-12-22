@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bbj287jvqfvd4"]
+
+[ext_resource type="Texture2D" uid="uid://b1qlrw3782k3w" path="res://cards/ex/Oni_Palooza_[Sin_Doll_—_“].png" id="1_easai"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_y4iy3"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_uebjk"]
+
+[node name="Oni_Palooza_[Sin_Doll_—_“]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_easai")
+script = ExtResource("2_y4iy3")
+Backside = ExtResource("3_uebjk")
+ID = 1022

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dfgm767g5pxyy"]
+
+[ext_resource type="Texture2D" uid="uid://ca7pv1kpe31vn" path="res://cards/ex/7-Colored_Puppeteer_Alter_[Hex_Doll].png" id="1_mhcpy"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_tb07s"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_u5my1"]
+
+[node name="7-Colored_Puppeteer_Alter_[Hex_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_mhcpy")
+script = ExtResource("2_tb07s")
+Backside = ExtResource("3_u5my1")
+ID = 1003

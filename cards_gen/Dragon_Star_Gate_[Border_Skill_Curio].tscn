@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bdmnw1b0u65pn"]
+
+[ext_resource type="Texture2D" uid="uid://d2sa2aiwtf67r" path="res://cards/ex/Dragon_Star_Gate_[Border_Skill_Curio].png" id="1_tyvw8"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_crks4"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_c0fyt"]
+
+[node name="Dragon_Star_Gate_[Border_Skill_Curio]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_tyvw8")
+script = ExtResource("2_crks4")
+Backside = ExtResource("3_c0fyt")
+ID = 1009

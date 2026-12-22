@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://oe0ph7u1ag2a"]
+
+[ext_resource type="Texture2D" uid="uid://pkyguco8uovj" path="res://cards/dolls/7-Colored_Grimoire_[Skill_Curio].png" id="1_akd64"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_ukjo0"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_ub3lt"]
+
+[node name="7-Colored_Grimoire_[Skill_Curio]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_akd64")
+script = ExtResource("2_ukjo0")
+Backside = ExtResource("3_ub3lt")
+ID = 2001

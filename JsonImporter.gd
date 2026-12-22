@@ -158,12 +158,12 @@ func AddtoScene(card, id, category):
 	
 	node.texture = load(card)
 	node.name = card.get_slice("/",4).get_slice(".",0)
-	node.set("ID", id)
+	node.ID = id
 	
 	var scene = PackedScene.new()
 	var result = scene.pack(node)
 	if result == OK:
-		var error = ResourceSaver.save(scene, "res://cards_gen/%s/%s.tscn" %[category,node.name])  # Or "user://..."
+		var error = ResourceSaver.save(scene, "res://cards_gen/%s.tscn" % node.name)  # Or "user://..."
 		if error != OK:
 			push_error("An error occurred while saving the scene to disk.")
 
@@ -174,11 +174,11 @@ func _run() -> void:
 	for card in spell_cards :
 		id += 1
 		AddtoScene(card, id, "spell")
-	id += 1000
+	id = 1000
 	for card in ex_cards :
 		id += 1
 		AddtoScene(card, id, "ex")
-	id += 1000
+	id = 2000
 	for card in base_cards :
 		id += 1
 		AddtoScene(card, id, "base")

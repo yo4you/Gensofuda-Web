@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://btc2ojw6pke2t"]
+
+[ext_resource type="Texture2D" uid="uid://g1n2g85hiyyf" path="res://cards/dolls/Hideout_of_the_Three_Fairies_[io].png" id="1_l8y35"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_c3i08"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_0gip5"]
+
+[node name="Hideout_of_the_Three_Fairies_[io]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_l8y35")
+script = ExtResource("2_c3i08")
+Backside = ExtResource("3_0gip5")
+ID = 2037

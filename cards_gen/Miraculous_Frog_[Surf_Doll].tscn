@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cup773kotu6ig"]
+
+[ext_resource type="Texture2D" uid="uid://bcpftcbrl25gm" path="res://cards/dolls/Miraculous_Frog_[Surf_Doll].png" id="1_cqvrt"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_w5cgd"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_b076y"]
+
+[node name="Miraculous_Frog_[Surf_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_cqvrt")
+script = ExtResource("2_w5cgd")
+Backside = ExtResource("3_b076y")
+ID = 2044

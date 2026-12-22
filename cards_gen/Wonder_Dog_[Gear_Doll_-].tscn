@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bbdv86yvcx1tu"]
+
+[ext_resource type="Texture2D" uid="uid://c4f7kg0ow53gc" path="res://cards/ex/Wonder_Dog_[Gear_Doll_-].png" id="1_hyxuw"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_rb5jk"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_dq6w1"]
+
+[node name="Wonder_Dog_[Gear_Doll_-]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_hyxuw")
+script = ExtResource("2_rb5jk")
+Backside = ExtResource("3_dq6w1")
+ID = 1034

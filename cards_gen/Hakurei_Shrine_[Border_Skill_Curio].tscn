@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c4p82u4rnqujl"]
+
+[ext_resource type="Texture2D" uid="uid://358rbkk8r7g1" path="res://cards/dolls/Hakurei_Shrine_[Border_Skill_Curio].png" id="1_eg45e"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_rg7mf"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_ydrht"]
+
+[node name="Hakurei_Shrine_[Border_Skill_Curio]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_eg45e")
+script = ExtResource("2_rg7mf")
+Backside = ExtResource("3_ydrht")
+ID = 2034

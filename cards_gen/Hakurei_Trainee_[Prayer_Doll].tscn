@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c1prnmhudjg0g"]
+
+[ext_resource type="Texture2D" uid="uid://drb5mqqgphirg" path="res://cards/dolls/Hakurei_Trainee_[Prayer_Doll].png" id="1_onda1"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_bdbq8"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_8sysj"]
+
+[node name="Hakurei_Trainee_[Prayer_Doll]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_onda1")
+script = ExtResource("2_bdbq8")
+Backside = ExtResource("3_8sysj")
+ID = 2036
