@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://gbcepg5jhjuq" path="res://sprites/oz.png" id="2_h1yon"]
 
 [node name="CardSlot" unique_id=555370967 instance=ExtResource("1_h1yon")]
+spell_targets = 8
 
 [node name="Border" parent="." index="1" unique_id=30165570]
 modulate = Color(0.802603, 0.4763379, 0.90895617, 1)

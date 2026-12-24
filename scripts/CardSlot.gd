@@ -38,7 +38,7 @@ func AddCard(card : Card):
 		add_child(card)
 		
 	if card.Option and (get_parent().name == "board"):
-		move_child(card, len(Cards.filter(func(card): return card.Option)))
+		move_child(card, len(Cards.filter(func(fcard): return fcard.Option)))
 		Cards.push_front(card)
 	else:
 		Cards.append(card)

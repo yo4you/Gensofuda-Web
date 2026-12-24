@@ -154,7 +154,7 @@ var cards_rc = [
 	"res://cards_gen/[Phantom_of_the_Grand_Guignol]_[Last_Word_Spell_Card].tscn"
 	]
 
-var cards : Dictionary[int, Resource] = {}
+var cards : Dictionary[int, Card] = {}
 	
 static var HZ : CardSlot
 static var OZ : CardSlot
@@ -169,7 +169,7 @@ func _init() -> void:
 	for card_rc in cards_rc :
 			var rc : Resource = load(card_rc)
 			var card : Card = rc.instantiate()
-			cards[card.ID] = rc
+			cards[card.ID] = card
 			
 func _ready() -> void:
 	HZ = $"P1/hz"
@@ -179,22 +179,22 @@ func _ready() -> void:
 	Hover = $"Hover"
 	
 		
-func GetSpells() -> Dictionary[int, Resource]:
-	var out : Dictionary[int, Resource] = {}
+func GetSpells() -> Dictionary[int, Card]:
+	var out : Dictionary[int, Card] = {}
 	for id in cards:
 		if id < 1000 :
 			out[id] = cards[id]
 	return out
 	
-func GetEx() -> Dictionary[int, Resource]:
-	var out : Dictionary[int, Resource] = {}
+func GetEx() -> Dictionary[int, Card]:
+	var out : Dictionary[int, Card] = {}
 	for id in cards:
 		if id >= 1000 and id < 2000 :
 			out[id] = cards[id]
 	return out	
 	
-func GetDolls() -> Dictionary[int, Resource]:
-	var out : Dictionary[int, Resource] = {}
+func GetDolls() -> Dictionary[int, Card]:
+	var out : Dictionary[int, Card] = {}
 	for id in cards:
 		if id >= 2000 and id < 3000 :
 			out[id] = cards[id]

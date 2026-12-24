@@ -5,6 +5,7 @@
 
 [node name="CardSlot" type="Area2D" unique_id=555370967]
 script = ExtResource("1_jmuc5")
+spell_targets = 111
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=794517069]
 position = Vector2(-12, -17)

@@ -58,7 +58,7 @@ func _on_gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.button_index and event.button_index == MOUSE_BUTTON_LEFT:
 		if event.is_released():
 			if CardManager.Hover.slot and CardManager.Hover.slot != self:
-				CardManager.Instance.Move(CardManager.Hover.slot, CardManager.Hand)
+				CardManager.Instance.Move(CardManager.Hover.slot, CardManager.Hand, 1)
 			CardManager.Hover.Stop()
 		elif selected != -1:
 			CardManager.Hover.show()

@@ -121,27 +121,35 @@ position = Vector2(193.50917, 501.2673)
 
 [node name="deck" parent="P1" unique_id=1022496250 instance=ExtResource("3_272bh")]
 position = Vector2(-89.256996, 285.6224)
+spell_targets = 0
 
 [node name="deck2" parent="P1" unique_id=99871480 instance=ExtResource("3_272bh")]
 position = Vector2(-207.07625, 284.1943)
+spell_targets = 0
 
 [node name="ex" parent="P1" unique_id=1457633637 instance=ExtResource("4_5vw27")]
 position = Vector2(-147.80959, 286.33646)
+spell_targets = 0
 
 [node name="sc0" parent="P1" unique_id=824244068 instance=ExtResource("5_kek77")]
 position = Vector2(-150.66583, 211.85983)
+spell_targets = 0
 
 [node name="sc1" parent="P1" unique_id=607037878 instance=ExtResource("5_kek77")]
 position = Vector2(-103.665825, 211.85983)
+spell_targets = 0
 
 [node name="sc2" parent="P1" unique_id=1585434115 instance=ExtResource("5_kek77")]
 position = Vector2(-56.665825, 211.85983)
+spell_targets = 0
 
 [node name="hz" parent="P1" unique_id=432825826 instance=ExtResource("6_4c57u")]
 position = Vector2(375.59348, 218.50113)
+spell_targets = 0
 
 [node name="oz" parent="P1" unique_id=1785432716 instance=ExtResource("7_efxa6")]
 position = Vector2(426.29144, 217.07303)
+spell_targets = 0
 
 [node name="spirit_0" parent="P1" unique_id=1762512056 instance=ExtResource("9_ycdy4")]
 position = Vector2(372.0232, 286.33646)
@@ -210,27 +218,35 @@ rotation = 3.1415925
 
 [node name="deck" parent="P2" unique_id=1222845602 instance=ExtResource("3_272bh")]
 position = Vector2(-377.73563, 3.0517578e-05)
+spell_targets = 0
 
 [node name="deck2" parent="P2" unique_id=1216200371 instance=ExtResource("3_272bh")]
 position = Vector2(-481.9878, -0.71401596)
+spell_targets = 0
 
 [node name="ex" parent="P2" unique_id=1357239773 instance=ExtResource("4_5vw27")]
 position = Vector2(-428.43362, -0.7140198)
+spell_targets = 0
 
 [node name="sc0" parent="P2" unique_id=1188485058 instance=ExtResource("5_kek77")]
 position = Vector2(-465.30914, -81.40237)
+spell_targets = 0
 
 [node name="sc1" parent="P2" unique_id=1201727264 instance=ExtResource("5_kek77")]
 position = Vector2(-418.30914, -81.40237)
+spell_targets = 0
 
 [node name="sc2" parent="P2" unique_id=1302733552 instance=ExtResource("5_kek77")]
 position = Vector2(-371.3091, -81.40237)
+spell_targets = 0
 
 [node name="hz" parent="P2" unique_id=247835995 instance=ExtResource("6_4c57u")]
 position = Vector2(44.985516, -109.25059)
+spell_targets = 0
 
 [node name="oz" parent="P2" unique_id=357844766 instance=ExtResource("7_efxa6")]
 position = Vector2(92.82727, -109.96463)
+spell_targets = 0
 
 [node name="spirit_0" parent="P2" unique_id=74925379 instance=ExtResource("9_ycdy4")]
 position = Vector2(50.69797, -40.701225)
@@ -347,6 +363,21 @@ grow_horizontal = 0
 grow_vertical = 1
 isSpell = true
 
+[node name="count" parent="Control/ItemListSC/HBoxContainer" parent_id_path=PackedInt32Array(1911449053, 1891026923) index="2" unique_id=892347689]
+visible = false
+
+[node name="clear" parent="Control/ItemListSC/HBoxContainer" parent_id_path=PackedInt32Array(1911449053, 1891026923) index="3" unique_id=1289090146]
+visible = false
+
+[node name="count2" parent="Control/ItemListSC/HBoxContainer" parent_id_path=PackedInt32Array(1911449053, 1891026923) index="4" unique_id=2121745613]
+visible = false
+
+[node name="copy" parent="Control/ItemListSC/HBoxContainer" parent_id_path=PackedInt32Array(1911449053, 1891026923) index="5" unique_id=724236689]
+visible = false
+
+[node name="paste" parent="Control/ItemListSC/HBoxContainer" parent_id_path=PackedInt32Array(1911449053, 1891026923) index="6" unique_id=691044094]
+visible = false
+
 [node name="ItemListEX" parent="Control" unique_id=1993328723 instance=ExtResource("10_dg77c")]
 visible = false
 z_index = 6
@@ -429,3 +460,5 @@ layout_direction = 2
 [connection signal="gui_input" from="Hand" to="Hand" method="_on_gui_input"]
 [connection signal="mouse_entered" from="Hand" to="Hand" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="Hand" to="Hand" method="_on_mouse_exited"]
+
+[editable path="Control/ItemListSC"]
