@@ -170,7 +170,6 @@ func AddtoScene(card, id, category):
 
 func _run() -> void:
 	var id = 0
-	
 	for card in spell_cards :
 		id += 1
 		AddtoScene(card, id, "spell")

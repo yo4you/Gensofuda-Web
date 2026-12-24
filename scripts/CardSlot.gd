@@ -12,14 +12,19 @@ var drag_start = Vector2.ZERO
 func Update():
 	var i = 0
 	var option = 0
-	for i_card in Cards:
+	for i_card in get_children():
+		if i_card is not Card:
+			continue
 		if i < 6 :
-			if i_card.Option:
-				option += 1
-				i_card.global_position = global_position + Vector2(0, option * 15).rotated(Cards[0].rotation)
-			else :
-				i_card.global_position = global_position + Vector2(0, i * 2)
-				i += 1
+			i += 1
+			
+		if i_card.Option and get_parent().name == "board" and i_card.FaceUp:
+			option += 1
+			i_card.global_position = global_position + Vector2(0, option * 15).rotated(Cards[0].rotation)
+		else :
+			i_card.global_position = global_position + Vector2(0, i * 2)
+	
+		i_card.z_index = i
 	cards_changed.emit()
 
 func RemoveCard(n):
@@ -31,7 +36,8 @@ func AddCard(card : Card):
 		card.reparent(self)
 	else :
 		add_child(card)
-	if card.Option:
+		
+	if card.Option and (get_parent().name == "board"):
 		move_child(card, len(Cards.filter(func(card): return card.Option)))
 		Cards.push_front(card)
 	else:
@@ -46,7 +52,7 @@ func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> voi
 		drag_start = get_viewport().get_mouse_position()
 		if event.is_released() and menu:
 			if CardManager.Hover.slot and CardManager.Hover.slot != self:
-				if CardManager.Hover.slot.get_parent().name == "board":
+				if CardManager.Hover.slot.get_parent().name == "board" and CardManager.Hover.index == -1:
 					CardManager.Instance.Move(CardManager.Hover.slot, self)
 				else:
 					CardManager.Instance.Move(CardManager.Hover.slot, self, 1, CardManager.Hover.index)
@@ -103,7 +109,7 @@ func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("Search"):
 		CardManager.Instance.Search(self)
 	if Input.is_action_just_pressed("Shuffle"):
-		CardManager.Instance.Search(self)
+		CardManager.Instance.Shuffle(self)
 	if Input.is_action_just_pressed("Populate"):
 		CardManager.Instance.Populate(self)
 

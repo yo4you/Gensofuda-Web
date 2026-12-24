@@ -345,6 +345,7 @@ offset_right = 1121.0
 offset_bottom = 562.0
 grow_horizontal = 0
 grow_vertical = 1
+isSpell = true
 
 [node name="ItemListEX" parent="Control" unique_id=1993328723 instance=ExtResource("10_dg77c")]
 visible = false
@@ -359,6 +360,7 @@ offset_right = 1106.0
 offset_bottom = 568.0
 grow_horizontal = 0
 grow_vertical = 1
+isEx = true
 
 [node name="ItemList" parent="Control" unique_id=356418553 instance=ExtResource("10_dg77c")]
 visible = false

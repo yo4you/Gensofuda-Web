@@ -9,4 +9,5 @@ scale = Vector2(0.1, 0.1)
 texture = ExtResource("1_ojrpj")
 script = ExtResource("2_mu5vw")
 Backside = ExtResource("3_27h8c")
+Option = true
 ID = 2006

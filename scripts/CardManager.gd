@@ -218,10 +218,6 @@ func Move(from : CardSlot, to : CardSlot, amount = 999, index = -1):
 			to.AddCard(from.Cards[-c + i])
 			from.RemoveCard(-c + i)
 
-func SetOption():
-	print("figure out how to set options...")
-	pass
-
 func Flip(slot : CardSlot, index : int = -1):
 	if index != -1:
 		slot.Cards[index].Flip()
