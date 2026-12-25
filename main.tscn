@@ -307,7 +307,7 @@ offset_right = 8.0
 offset_bottom = 8.0
 toggle_mode = false
 switch_on_hover = true
-item_count = 8
+item_count = 9
 popup/item_0/text = "turn"
 popup/item_0/id = 0
 popup/item_1/text = "flip"
@@ -322,8 +322,9 @@ popup/item_5/text = "hz"
 popup/item_5/id = 5
 popup/item_6/text = "oz"
 popup/item_6/id = 6
-popup/item_7/text = "dissmiss"
+popup/item_7/text = "dismiss"
 popup/item_7/id = 7
+popup/item_8/id = 8
 script = ExtResource("9_kek77")
 
 [node name="hp2" parent="Control" unique_id=2006381852 instance=ExtResource("10_ycdy4")]
@@ -331,7 +332,7 @@ layout_mode = 0
 offset_left = 1052.0
 offset_top = 161.0
 offset_right = 1129.0
-offset_bottom = 255.0
+offset_bottom = 269.0
 
 [node name="hp1" parent="Control" unique_id=327160373 instance=ExtResource("10_ycdy4")]
 layout_mode = 0
@@ -342,6 +343,7 @@ offset_bottom = 304.0
 
 [node name="Preview" type="Sprite2D" parent="Control" unique_id=381508509]
 visible = false
+z_index = 206
 position = Vector2(32, 26.999998)
 scale = Vector2(0.9444444, 0.96153843)
 texture = ExtResource("14_82xsv")
@@ -425,7 +427,7 @@ layout_mode = 2
 
 [node name="close" type="Button" parent="Control/Search/HBoxContainer" unique_id=1915189153]
 layout_mode = 2
-text = "✔"
+text = "OK"
 
 [node name="search" type="LineEdit" parent="Control/Search/HBoxContainer" unique_id=1868776553]
 custom_minimum_size = Vector2(300, 0)
@@ -467,27 +469,45 @@ same_column_width = true
 icon_scale = 0.3
 
 [node name="Hand" type="ScrollContainer" parent="." unique_id=960677573]
+z_index = 50
 anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_top = 350.0
-offset_right = 1150.0
-offset_bottom = 649.9999
+offset_right = 1152.0
+offset_bottom = 648.0
 grow_horizontal = 2
 grow_vertical = 0
+pivot_offset = Vector2(0, 298)
 size_flags_horizontal = 3
 size_flags_vertical = 10
 offset_transform_position = Vector2(1.345, 0)
 script = ExtResource("12_yaehf")
 PrefabCard = ExtResource("13_074og")
-metadata/_edit_use_anchors_ = true
 
 [node name="Cards" type="HBoxContainer" parent="Hand" unique_id=1985077586]
 propagate_maximum_size = false
 layout_mode = 2
 size_flags_vertical = 3
 layout_direction = 2
+
+[node name="HandColorBar" type="Control" parent="." unique_id=1557320998]
+visible = false
+modulate = Color(0, 1, 1, 0.53333336)
+layout_mode = 3
+anchors_preset = 0
+offset_top = 639.0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="ColorRect" type="ColorRect" parent="HandColorBar" unique_id=1018297282]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [connection signal="cards_changed" from="P1/Hand" to="Hand" method="_on_hand_cards_changed"]
 [connection signal="focus_exited" from="Control/Search" to="Control/Search" method="_on_focus_exited"]

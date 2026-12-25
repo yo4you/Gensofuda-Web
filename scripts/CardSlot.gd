@@ -12,7 +12,7 @@ var drag_start = Vector2.ZERO
 func Update():
 	var i = 0
 	var option = 0
-	for i_card in get_children():
+	for i_card in Cards:
 		if i_card is not Card:
 			continue
 		if i < 6 :
@@ -46,6 +46,8 @@ func AddCard(card : Card):
 
 func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> void:
 	var menu = $"../../Control/menu"
+	if get_viewport().gui_get_focus_owner():
+		return
 
 	# lmb pressed
 	if event is InputEventMouseButton and event.button_index and event.button_index == MOUSE_BUTTON_LEFT:
@@ -66,7 +68,11 @@ func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> voi
 func _process(_delta: float) -> void:
 	if not mouse_hover:
 		return
-	if drag_start != Vector2.ZERO and drag_start.distance_to(get_viewport().get_mouse_position()) > 10  and len(Cards):
+		
+	if get_viewport().gui_get_focus_owner():
+		return
+		
+	if drag_start != Vector2.ZERO and drag_start.distance_to(get_viewport().get_mouse_position()) > 10 and len(Cards):
 		CardManager.Hover.show()
 		CardManager.Hover.slot = self
 		CardManager.Hover.texture = Cards[-1].texture

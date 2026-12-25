@@ -2,10 +2,6 @@ extends MenuButton
 
 var slot : CardSlot
 
-@onready var HZ = $"../../P1/hz"
-@onready var OZ = $"../../P1/oz"
-@onready var hand = $"../../P1/Hand"
-
 func Show(pslot : CardSlot):
 	slot = pslot
 	#todo determine options
@@ -22,19 +18,24 @@ func _on_item_menu_pressed(id: int):
 	var option = get_popup().get_item_text(id) 
 	match id :
 		Options.DRAW:
-			man.Move(slot, hand, 1)
+			man.Move(slot, CardManager.Hand, 1)
 		Options.FLIP:
 			man.Flip(slot)
 		Options.HZ:
-			man.Move(slot, HZ)
+			man.Move(slot, CardManager.HZ)
 		Options.OZ:
-			man.Move(slot, OZ)
+			man.Move(slot, CardManager.OZ)
 		Options.POPULATE:
 			man.Populate(slot)
 		Options.SEARCH:
 			man.Search(slot)
 		Options.TURN:
 			man.Turn(slot)
+		Options.SHUFFLE:
+			man.Shuffle(slot)
+		Options.DISMISS:
+			#todo ex cards go to ex deck
+			man.Move(slot, CardManager.Deck)
 		_:
 			printerr("not recognized:", option)
 	

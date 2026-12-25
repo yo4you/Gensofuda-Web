@@ -4,13 +4,14 @@
 
 [node name="HP" type="VBoxContainer" unique_id=2006381852]
 offset_right = 77.0
-offset_bottom = 109.0
+offset_bottom = 106.0
 alignment = 1
 script = ExtResource("1_h0dse")
 
 [node name="tracker" type="TextEdit" parent="." unique_id=327160373]
 custom_minimum_size = Vector2(0, 24)
 layout_mode = 2
+size_flags_vertical = 3
 text = "8000"
 
 [node name="1k" type="HBoxContainer" parent="." unique_id=665707533]
@@ -47,6 +48,8 @@ layout_mode = 2
 text = "+
 "
 
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="mouse_exited" from="tracker" to="." method="_on_mouse_exited"]
 [connection signal="pressed" from="1k/-" to="." method="_on__pressed_minusThousand"]
 [connection signal="pressed" from="1k/+" to="." method="_on__pressedThousand"]
 [connection signal="pressed" from="100/-" to="." method="_on__pressedMinusHundred"]

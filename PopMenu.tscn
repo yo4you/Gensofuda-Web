@@ -15,7 +15,7 @@ layout_mode = 2
 
 [node name="close" type="Button" parent="HBoxContainer" unique_id=1915189153]
 layout_mode = 2
-text = "✔"
+text = "OK"
 
 [node name="search" type="LineEdit" parent="HBoxContainer" unique_id=1868776553]
 custom_minimum_size = Vector2(300, 0)
@@ -24,7 +24,7 @@ placeholder_text = "search..."
 
 [node name="count" type="Label" parent="HBoxContainer" unique_id=892347689]
 layout_mode = 2
-text = "00 CARDS"
+text = "00 CARDS "
 
 [node name="clear" type="Button" parent="HBoxContainer" unique_id=1289090146]
 layout_mode = 2

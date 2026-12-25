@@ -159,6 +159,7 @@ var cards : Dictionary[int, Card] = {}
 static var HZ : CardSlot
 static var OZ : CardSlot
 static var Hand : CardSlot
+static var Deck : CardSlot
 static var Preview
 static var Hover
 
@@ -175,6 +176,7 @@ func _ready() -> void:
 	HZ = $"P1/hz"
 	OZ = $"P1/oz"
 	Hand = $"P1/Hand"
+	Deck = $"P1/deck"
 	Preview = $Control/Preview
 	Hover = $"Hover"
 	
@@ -234,6 +236,7 @@ func Populate(slot : CardSlot):
 		pop = ex_pop
 	pop.slot = slot
 	pop.show()
+	pop.grab()
 	slot.Update()
 
 func Shuffle(slot : CardSlot):

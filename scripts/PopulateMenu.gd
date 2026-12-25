@@ -43,6 +43,7 @@ func _ready() -> void:
 func PopFor(pslot : CardSlot):
 	slot = pslot
 	item_list.deselect_all()
+	item_list.grab_focus()
 
 func Close():
 	search.clear()
@@ -85,9 +86,9 @@ func _on_item_list_item_clicked(index: int, _at_position: Vector2, mouse_button_
 	
 	if (mouse_button_index == 1):
 		AddToIndex(real_index, 1)
-	if (mouse_button_index == 2 and item_list.get_item_text(index).to_int() != 0):
+	if (mouse_button_index == 2):
 		AddToIndex(real_index, -1)
-	if isSpell :
+	if isSpell and mouse_button_index == 1:
 		Close()
 		_on_clear_pressed()
 
@@ -95,7 +96,11 @@ func AddToIndex(index, delta):
 	if item_list.get_item_text(index).to_int() + delta >= 0:
 		item_list.set_item_text(index, str(item_list.get_item_text(index).to_int() + delta))
 		Count(delta)
-		Filter(search.text)
+		Update()
+		
+func Update():
+	Filter(search.text)
+
 	
 func Count(diff):
 	selected_count += diff
@@ -113,6 +118,7 @@ func _on_clear_pressed() -> void:
 	Count(-selected_count)
 	for i in range(item_list.item_count):
 		item_list.set_item_text(i, "0")
+	Update()
 
 func IDtoIndex(id) -> int :
 	for i in len(collection_arr):
@@ -128,6 +134,8 @@ func LoadFromString(text : String):
 			var index = IDtoIndex(id.to_int())
 			if (index != -1) :
 				AddToIndex(index, 1)
+	Update()
+
 
 func Filter(search_term):
 	item_list_show.icon_mode = item_list.ICON_MODE_TOP
@@ -154,6 +162,7 @@ func Filter(search_term):
 	
 func _on_paste_pressed() -> void:
 	LoadFromString(DisplayServer.clipboard_get())
+	
 
 func _on_line_edit_text_changed(new_text: String) -> void:
 	Filter(new_text)
