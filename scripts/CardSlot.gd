@@ -72,17 +72,11 @@ func _process(_delta: float) -> void:
 	if get_viewport().gui_get_focus_owner():
 		return
 		
-	if drag_start != Vector2.ZERO and drag_start.distance_to(get_viewport().get_mouse_position()) > 10 and len(Cards):
-		CardManager.Hover.show()
-		CardManager.Hover.slot = self
-		CardManager.Hover.texture = Cards[-1].texture
-		drag_start = Vector2.ZERO
-		
 	if Input.is_action_pressed("Focus") and len(Cards):
 		var preview = Cards[-1]
-		
 		var pos = get_local_mouse_position().y
 		var opts = Cards.filter(func(card): return card.Option)
+		
 		if len(opts) :
 			if pos > 0:
 				preview = opts[0]
@@ -97,7 +91,17 @@ func _process(_delta: float) -> void:
 		CardManager.Preview.texture = preview.texture
 	else :
 		CardManager.Preview.hide()
-
+	
+	
+	if CardManager.Hand_UI.selected != -1:
+		return
+	
+	if drag_start != Vector2.ZERO and drag_start.distance_to(get_viewport().get_mouse_position()) > 10 and len(Cards):
+		CardManager.Hover.show()
+		CardManager.Hover.slot = self
+		CardManager.Hover.texture = Cards[-1].texture
+		drag_start = Vector2.ZERO
+		
 	if Input.is_action_just_pressed("Default"):
 		pass
 	if Input.is_action_just_pressed("Delete"):

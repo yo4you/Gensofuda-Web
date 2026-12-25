@@ -163,6 +163,8 @@ static var Deck : CardSlot
 static var Preview
 static var Hover
 
+static var Hand_UI
+
 static var Instance : CardManager
 
 func _init() -> void:
@@ -179,8 +181,8 @@ func _ready() -> void:
 	Deck = $"P1/deck"
 	Preview = $Control/Preview
 	Hover = $"Hover"
-	
-		
+	Hand_UI = $Hand
+
 func GetSpells() -> Dictionary[int, Card]:
 	var out : Dictionary[int, Card] = {}
 	for id in cards:
