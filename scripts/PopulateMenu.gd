@@ -43,7 +43,8 @@ func _ready() -> void:
 func PopFor(pslot : CardSlot):
 	slot = pslot
 	item_list.deselect_all()
-	item_list.grab_focus()
+	item_list_show.grab_focus()
+	item_list_show.grab_click_focus()
 
 func Close():
 	search.clear()

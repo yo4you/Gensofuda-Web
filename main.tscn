@@ -324,6 +324,7 @@ popup/item_6/text = "oz"
 popup/item_6/id = 6
 popup/item_7/text = "dismiss"
 popup/item_7/id = 7
+popup/item_8/text = "shuffle"
 popup/item_8/id = 8
 script = ExtResource("9_kek77")
 
@@ -364,8 +365,12 @@ grow_horizontal = 0
 grow_vertical = 1
 isSpell = true
 
+[node name="close" parent="Control/ItemListSC/HBoxContainer" parent_id_path=PackedInt32Array(1911449053, 1891026923) index="0" unique_id=1915189153]
+text = "✔"
+
 [node name="count" parent="Control/ItemListSC/HBoxContainer" parent_id_path=PackedInt32Array(1911449053, 1891026923) index="2" unique_id=892347689]
 visible = false
+text = "00 CARDS"
 
 [node name="clear" parent="Control/ItemListSC/HBoxContainer" parent_id_path=PackedInt32Array(1911449053, 1891026923) index="3" unique_id=1289090146]
 visible = false
@@ -425,7 +430,7 @@ script = ExtResource("16_cegan")
 [node name="HBoxContainer" type="HBoxContainer" parent="Control/Search" unique_id=1891026923]
 layout_mode = 2
 
-[node name="close" type="Button" parent="Control/Search/HBoxContainer" unique_id=1915189153]
+[node name="close" type="Button" parent="Control/Search/HBoxContainer" unique_id=603078255]
 layout_mode = 2
 text = "OK"
 

@@ -11,9 +11,9 @@ extends Control
 var slot : CardSlot
 var has_mouse
 
-
-
 func Show(pslot : CardSlot):
+	item_list.grab_focus()
+	item_list.grab_click_focus()
 	search.clear()
 	item_list.clear()
 	slot = pslot

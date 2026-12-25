@@ -31,9 +31,7 @@ func SetForceHide(val : bool):
 func Select(i):
 	selected = i
 
-func _process(delta: float) -> void:
-	print(get_viewport().gui_get_focus_owner())
-	
+func _process(delta: float) -> void:	
 	position.y = lerpf(position.y, target, 5 * delta)
 	hand_color_bar.visible = has_mouse
 

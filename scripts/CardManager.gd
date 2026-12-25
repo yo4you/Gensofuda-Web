@@ -234,9 +234,8 @@ func Populate(slot : CardSlot):
 		pop = spell_pop
 	if slot.name == "ex":
 		pop = ex_pop
-	pop.slot = slot
+	pop.PopFor(slot)
 	pop.show()
-	pop.grab()
 	slot.Update()
 
 func Shuffle(slot : CardSlot):
