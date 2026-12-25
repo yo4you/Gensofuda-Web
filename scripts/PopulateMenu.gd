@@ -76,7 +76,7 @@ func _process(_delta: float) -> void:
 		Preview.show()
 	else :
 		Preview.hide()
-
+ 
 func _on_item_list_item_clicked(index: int, _at_position: Vector2, mouse_button_index: int) -> void:
 	var tt = item_list_show.get_item_tooltip(index)
 	if not search_inex.has(tt):
@@ -87,7 +87,9 @@ func _on_item_list_item_clicked(index: int, _at_position: Vector2, mouse_button_
 		AddToIndex(real_index, 1)
 	if (mouse_button_index == 2 and item_list.get_item_text(index).to_int() != 0):
 		AddToIndex(real_index, -1)
-
+	if isSpell :
+		Close()
+		_on_clear_pressed()
 
 func AddToIndex(index, delta):
 	if item_list.get_item_text(index).to_int() + delta >= 0:

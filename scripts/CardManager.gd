@@ -5,7 +5,7 @@ extends Node2D
 @onready var spell_pop = $Control/ItemListSC
 @onready var ex_pop = $Control/ItemListEX
 @onready var gen_pop = $Control/ItemList
-@onready var search_menu: ItemList = $Control/Search
+@onready var search_menu: VBoxContainer = $Control/Search
 
 var cards_rc = [
 	"res://cards_gen/7-Colored_Grimoire_[Skill_Curio].tscn",
