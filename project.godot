@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="gesnofuda_web"
-run/main_scene="uid://cgiv4l63f6v58"
+run/main_scene="uid://0h5on06a42ih"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 

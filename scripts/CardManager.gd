@@ -167,6 +167,12 @@ static var Hand_UI
 
 static var Instance : CardManager
 
+var SlotDict : Dictionary[int, CardSlot] = {}
+
+func RegisterSlot(slot : CardSlot):
+	SlotDict[slot.ID] = slot
+	pass
+
 func _init() -> void:
 	Instance = self
 	for card_rc in cards_rc :

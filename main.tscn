@@ -38,165 +38,210 @@ scale = Vector2(1.4004503, 1.4004503)
 
 [node name="CardSlot00" parent="board" unique_id=1318136859 instance=ExtResource("2_0xm2m")]
 position = Vector2(22.13573, 6)
+ID = -12
 
 [node name="CardSlot01" parent="board" unique_id=555370967 instance=ExtResource("2_0xm2m")]
 position = Vector2(87.82888, 6)
+ID = -11
 
 [node name="CardSlot02" parent="board" unique_id=2055364158 instance=ExtResource("2_0xm2m")]
 position = Vector2(158.52043, 6)
+ID = -10
 
 [node name="CardSlot03" parent="board" unique_id=1765049901 instance=ExtResource("2_0xm2m")]
 position = Vector2(226.35576, 6)
+ID = -9
 
 [node name="CardSlot04" parent="board" unique_id=373630182 instance=ExtResource("2_0xm2m")]
 position = Vector2(302.75977, 6)
+ID = -8
 
 [node name="CardSlot10" parent="board" unique_id=591391047 instance=ExtResource("2_0xm2m")]
 position = Vector2(22.13573, 81.40238)
+ID = -7
 
 [node name="CardSlot11" parent="board" unique_id=291158726 instance=ExtResource("2_0xm2m")]
 position = Vector2(87.82888, 81.40238)
+ID = -6
 
 [node name="CardSlot12" parent="board" unique_id=10272686 instance=ExtResource("2_0xm2m")]
 position = Vector2(159.23448, 81.40238)
+ID = -5
 
 [node name="CardSlot13" parent="board" unique_id=90734263 instance=ExtResource("2_0xm2m")]
 position = Vector2(226.35576, 81.40238)
+ID = -4
 
 [node name="CardSlot14" parent="board" unique_id=702091617 instance=ExtResource("2_0xm2m")]
 position = Vector2(302.75977, 81.40238)
+ID = -3
 
 [node name="CardSlot20" parent="board" unique_id=1501951920 instance=ExtResource("2_0xm2m")]
 position = Vector2(22.13573, 157.80637)
+ID = -2
 
 [node name="CardSlot21" parent="board" unique_id=2035374945 instance=ExtResource("2_0xm2m")]
 position = Vector2(87.82888, 157.80637)
+ID = -1
 
 [node name="CardSlot22" parent="board" unique_id=1549439253 instance=ExtResource("2_0xm2m")]
 position = Vector2(158.52043, 158.80637)
 
 [node name="CardSlot23" parent="board" unique_id=235230955 instance=ExtResource("2_0xm2m")]
 position = Vector2(226.35576, 158.80637)
+ID = 1
 
 [node name="CardSlot24" parent="board" unique_id=2021574512 instance=ExtResource("2_0xm2m")]
 position = Vector2(302.75977, 158.80637)
+ID = 2
 
 [node name="CardSlot30" parent="board" unique_id=773441877 instance=ExtResource("2_0xm2m")]
 position = Vector2(22.13573, 237.35254)
+ID = 3
 
 [node name="CardSlot31" parent="board" unique_id=1865265143 instance=ExtResource("2_0xm2m")]
 position = Vector2(87.82888, 236.35254)
+ID = 4
 
 [node name="CardSlot32" parent="board" unique_id=502234923 instance=ExtResource("2_0xm2m")]
 position = Vector2(158.52043, 237.35254)
+ID = 5
 
 [node name="CardSlot33" parent="board" unique_id=263723242 instance=ExtResource("2_0xm2m")]
 position = Vector2(226.35576, 237.35254)
+ID = 6
 
 [node name="CardSlot34" parent="board" unique_id=208721207 instance=ExtResource("2_0xm2m")]
 position = Vector2(302.75977, 237.35254)
+ID = 7
 
 [node name="CardSlot40" parent="board" unique_id=534846012 instance=ExtResource("2_0xm2m")]
 position = Vector2(22.13573, 315.61276)
+ID = 8
 
 [node name="CardSlot41" parent="board" unique_id=921360428 instance=ExtResource("2_0xm2m")]
 position = Vector2(87.82888, 315.61276)
+ID = 9
 
 [node name="CardSlot42" parent="board" unique_id=1852761414 instance=ExtResource("2_0xm2m")]
 position = Vector2(158.52043, 316.61276)
+ID = 10
 
 [node name="CardSlot43" parent="board" unique_id=1204137688 instance=ExtResource("2_0xm2m")]
 position = Vector2(226.35576, 316.61276)
+ID = 11
 
 [node name="CardSlot44" parent="board" unique_id=374544881 instance=ExtResource("2_0xm2m")]
 position = Vector2(302.75977, 316.61276)
+ID = 12
 
 [node name="P1" type="Node2D" parent="." unique_id=1109558521]
 position = Vector2(348, 71)
 scale = Vector2(1.4004503, 1.4004503)
 
 [node name="Hand" parent="P1" unique_id=1445974327 instance=ExtResource("2_0xm2m")]
-position = Vector2(193.50917, 501.2673)
+position = Vector2(192.08105, 694.06244)
+ID = 500
 
 [node name="deck" parent="P1" unique_id=1022496250 instance=ExtResource("3_272bh")]
 position = Vector2(-89.256996, 285.6224)
 spell_targets = 0
+ID = 402
 
 [node name="deck2" parent="P1" unique_id=99871480 instance=ExtResource("3_272bh")]
 position = Vector2(-207.07625, 284.1943)
 spell_targets = 0
+ID = 400
 
 [node name="ex" parent="P1" unique_id=1457633637 instance=ExtResource("4_5vw27")]
 position = Vector2(-147.80959, 286.33646)
 spell_targets = 0
+ID = 401
 
 [node name="sc0" parent="P1" unique_id=824244068 instance=ExtResource("5_kek77")]
 position = Vector2(-150.66583, 211.85983)
 spell_targets = 0
+ID = 300
 
 [node name="sc1" parent="P1" unique_id=607037878 instance=ExtResource("5_kek77")]
 position = Vector2(-103.665825, 211.85983)
 spell_targets = 0
+ID = 301
 
 [node name="sc2" parent="P1" unique_id=1585434115 instance=ExtResource("5_kek77")]
 position = Vector2(-56.665825, 211.85983)
 spell_targets = 0
+ID = 302
 
 [node name="hz" parent="P1" unique_id=432825826 instance=ExtResource("6_4c57u")]
 position = Vector2(375.59348, 218.50113)
 spell_targets = 0
+ID = 200
 
 [node name="oz" parent="P1" unique_id=1785432716 instance=ExtResource("7_efxa6")]
 position = Vector2(426.29144, 217.07303)
 spell_targets = 0
+ID = 201
 
 [node name="spirit_0" parent="P1" unique_id=1762512056 instance=ExtResource("9_ycdy4")]
-position = Vector2(372.0232, 286.33646)
+position = Vector2(372.0232, 286.33652)
 scale = Vector2(0.714056, 0.714056)
+ID = 100
 
 [node name="spirit_1" parent="P1" unique_id=2091659231 instance=ExtResource("9_ycdy4")]
 position = Vector2(405.58383, 286.33646)
 scale = Vector2(0.714056, 0.714056)
+ID = 101
 
 [node name="spirit_2" parent="P1" unique_id=670835467 instance=ExtResource("9_ycdy4")]
 position = Vector2(439.14447, 286.33646)
 scale = Vector2(0.714056, 0.714056)
+ID = 102
 
 [node name="spirit_3" parent="P1" unique_id=510092238 instance=ExtResource("9_ycdy4")]
 position = Vector2(473.41916, 286.33646)
 scale = Vector2(0.714056, 0.714056)
+ID = 103
 
 [node name="spirit_4" parent="P1" unique_id=1284802905 instance=ExtResource("9_ycdy4")]
 position = Vector2(507.69385, 286.33646)
 scale = Vector2(0.714056, 0.714056)
+ID = 104
 
 [node name="spirit_5" parent="P1" unique_id=1008278985 instance=ExtResource("9_ycdy4")]
 position = Vector2(541.25446, 286.33646)
 scale = Vector2(0.714056, 0.714056)
+ID = 105
 
 [node name="spirit_6" parent="P1" unique_id=1098238431 instance=ExtResource("9_ycdy4")]
 position = Vector2(372.0232, 332.7501)
 scale = Vector2(0.714056, 0.714056)
+ID = 106
 
 [node name="spirit_7" parent="P1" unique_id=172750184 instance=ExtResource("9_ycdy4")]
 position = Vector2(405.58383, 332.7501)
 scale = Vector2(0.714056, 0.714056)
+ID = 107
 
 [node name="spirit_8" parent="P1" unique_id=1029283480 instance=ExtResource("9_ycdy4")]
 position = Vector2(439.14447, 332.7501)
 scale = Vector2(0.714056, 0.714056)
+ID = 108
 
 [node name="spirit_9" parent="P1" unique_id=190504379 instance=ExtResource("9_ycdy4")]
 position = Vector2(473.41916, 332.7501)
 scale = Vector2(0.714056, 0.714056)
+ID = 109
 
 [node name="spirit_10" parent="P1" unique_id=2003642138 instance=ExtResource("9_ycdy4")]
 position = Vector2(507.69385, 332.7501)
 scale = Vector2(0.714056, 0.714056)
+ID = 110
 
 [node name="spirit_11" parent="P1" unique_id=1028704979 instance=ExtResource("9_ycdy4")]
-position = Vector2(541.25446, 332.7501)
+position = Vector2(541.25446, 333.46417)
 scale = Vector2(0.714056, 0.714056)
+ID = 111
 
 [node name="Hover" type="Sprite2D" parent="." unique_id=636133483]
 visible = false
@@ -212,88 +257,109 @@ rotation = 3.1415927
 scale = Vector2(1.4004503, 1.4004503)
 
 [node name="Hand" parent="P2" unique_id=1961507956 instance=ExtResource("2_0xm2m")]
-position = Vector2(-171.37344, 94.96947)
+position = Vector2(-178.51399, 279.19592)
 rotation = 3.1415925
+ID = -500
 
 [node name="deck" parent="P2" unique_id=1222845602 instance=ExtResource("3_272bh")]
 position = Vector2(-377.73563, 3.0517578e-05)
 spell_targets = 0
+ID = -400
 
 [node name="deck2" parent="P2" unique_id=1216200371 instance=ExtResource("3_272bh")]
 position = Vector2(-481.9878, -0.71401596)
 spell_targets = 0
+ID = -400
 
 [node name="ex" parent="P2" unique_id=1357239773 instance=ExtResource("4_5vw27")]
 position = Vector2(-428.43362, -0.7140198)
 spell_targets = 0
+ID = -400
 
 [node name="sc0" parent="P2" unique_id=1188485058 instance=ExtResource("5_kek77")]
 position = Vector2(-465.30914, -81.40237)
 spell_targets = 0
+ID = -300
 
 [node name="sc1" parent="P2" unique_id=1201727264 instance=ExtResource("5_kek77")]
 position = Vector2(-418.30914, -81.40237)
 spell_targets = 0
+ID = -301
 
 [node name="sc2" parent="P2" unique_id=1302733552 instance=ExtResource("5_kek77")]
 position = Vector2(-371.3091, -81.40237)
 spell_targets = 0
+ID = -302
 
 [node name="hz" parent="P2" unique_id=247835995 instance=ExtResource("6_4c57u")]
 position = Vector2(44.985516, -109.25059)
 spell_targets = 0
+ID = -200
 
 [node name="oz" parent="P2" unique_id=357844766 instance=ExtResource("7_efxa6")]
 position = Vector2(92.82727, -109.96463)
 spell_targets = 0
+ID = -201
 
 [node name="spirit_0" parent="P2" unique_id=74925379 instance=ExtResource("9_ycdy4")]
 position = Vector2(50.69797, -40.701225)
 scale = Vector2(0.714056, 0.714056)
+ID = -100
 
 [node name="spirit_1" parent="P2" unique_id=551084807 instance=ExtResource("9_ycdy4")]
 position = Vector2(84.258606, -40.701225)
 scale = Vector2(0.714056, 0.714056)
+ID = -101
 
 [node name="spirit_2" parent="P2" unique_id=117968237 instance=ExtResource("9_ycdy4")]
 position = Vector2(117.819244, -40.701225)
 scale = Vector2(0.714056, 0.714056)
+ID = -102
 
 [node name="spirit_3" parent="P2" unique_id=1679265536 instance=ExtResource("9_ycdy4")]
 position = Vector2(152.09393, -40.701225)
 scale = Vector2(0.714056, 0.714056)
+ID = -103
 
 [node name="spirit_4" parent="P2" unique_id=2033558228 instance=ExtResource("9_ycdy4")]
 position = Vector2(186.36864, -40.701225)
 scale = Vector2(0.714056, 0.714056)
+ID = -104
 
 [node name="spirit_5" parent="P2" unique_id=863816138 instance=ExtResource("9_ycdy4")]
 position = Vector2(219.92924, -40.701225)
 scale = Vector2(0.714056, 0.714056)
+ID = -105
 
 [node name="spirit_6" parent="P2" unique_id=167789508 instance=ExtResource("9_ycdy4")]
 position = Vector2(50.69797, 5.712429)
 scale = Vector2(0.714056, 0.714056)
+ID = -106
 
 [node name="spirit_7" parent="P2" unique_id=1212769446 instance=ExtResource("9_ycdy4")]
 position = Vector2(84.258606, 5.712429)
 scale = Vector2(0.714056, 0.714056)
+ID = -107
 
 [node name="spirit_8" parent="P2" unique_id=1840889701 instance=ExtResource("9_ycdy4")]
 position = Vector2(117.819244, 5.712429)
 scale = Vector2(0.714056, 0.714056)
+ID = -108
 
 [node name="spirit_9" parent="P2" unique_id=1388814556 instance=ExtResource("9_ycdy4")]
 position = Vector2(152.09393, 5.712429)
 scale = Vector2(0.714056, 0.714056)
+ID = -109
 
 [node name="spirit_10" parent="P2" unique_id=1095323523 instance=ExtResource("9_ycdy4")]
 position = Vector2(186.36864, 5.712429)
 scale = Vector2(0.714056, 0.714056)
+ID = -110
 
 [node name="spirit_11" parent="P2" unique_id=364177246 instance=ExtResource("9_ycdy4")]
 position = Vector2(219.92924, 5.712429)
 scale = Vector2(0.714056, 0.714056)
+ID = -111
 
 [node name="Control" type="Control" parent="." unique_id=101874125]
 layout_mode = 3
@@ -498,7 +564,6 @@ size_flags_vertical = 3
 layout_direction = 2
 
 [node name="HandColorBar" type="Control" parent="." unique_id=1557320998]
-visible = false
 modulate = Color(0, 1, 1, 0.53333336)
 layout_mode = 3
 anchors_preset = 0

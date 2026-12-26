@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://0h5on06a42ih"]
+
+[ext_resource type="Script" uid="uid://cm6kwonf33swc" path="res://ConnectionMenu.gd" id="1_5dovn"]
+
+[node name="JoinPanel" type="Node2D" unique_id=2032326983]
+script = ExtResource("1_5dovn")
+
+[node name="Panel" type="Panel" parent="." unique_id=695881251]
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=544641441]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -197.0
+offset_top = -109.0
+offset_right = 208.0
+offset_bottom = -32.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextEdit" type="TextEdit" parent="Panel/VBoxContainer" unique_id=540304687]
+layout_mode = 2
+size_flags_vertical = 3
+text = "127.0.0.1"
+placeholder_text = "game name..."
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=210012633]
+layout_mode = 2
+
+[node name="server" type="Button" parent="Panel/VBoxContainer/HBoxContainer" unique_id=1268015488]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Server
+"
+
+[node name="client" type="Button" parent="Panel/VBoxContainer/HBoxContainer" unique_id=819618420]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Client"
+
+[connection signal="button_up" from="Panel/VBoxContainer/HBoxContainer/server" to="." method="_on_server_button_up"]
+[connection signal="button_down" from="Panel/VBoxContainer/HBoxContainer/client" to="." method="_on_client_button_down"]
