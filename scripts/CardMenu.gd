@@ -8,7 +8,7 @@ func Show(pslot : CardSlot):
 	show_popup()
 
 func _button_pressed():
-	print("Hello world!")
+	pass
 
 func _ready():
 	get_popup().id_pressed.connect(_on_item_menu_pressed)
@@ -32,7 +32,7 @@ func _on_item_menu_pressed(id: int):
 		Options.TURN:
 			man.Turn(slot)
 		Options.SHUFFLE:
-			man.Shuffle(slot)
+			man.Shuffle(slot, randi())
 		Options.DISMISS:
 			#todo ex cards go to ex deck
 			man.Move(slot, CardManager.Deck)

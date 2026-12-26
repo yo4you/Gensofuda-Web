@@ -121,7 +121,7 @@ func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("Search"):
 		CardManager.Instance.Search(self)
 	if Input.is_action_just_pressed("Shuffle"):
-		CardManager.Instance.Shuffle(self)
+		CardManager.Instance.Shuffle(self, randi())
 	if Input.is_action_just_pressed("Populate"):
 		CardManager.Instance.Populate(self)
 

@@ -212,8 +212,17 @@ func GetDolls() -> Dictionary[int, Card]:
 
 func AddCards(slot : CardSlot, new_cards : Array[Card]):
 	for card in new_cards :
-		slot.AddCard(card)
-		card.Flip()
+		AddCard(slot, card)
+
+func AddCard(slot : CardSlot, new_card : Card):
+	slot.AddCard(new_card)
+	new_card.Flip()
+
+@rpc
+func R_AddCard(slot_id : int, card_id : int):
+	var card = cards[card_id].duplicate()
+	AddCard(SlotDict[slot_id], card)
+
 
 func Move(from : CardSlot, to : CardSlot, amount = 999, index = -1):
 	if len(from.Cards) == 0 :
@@ -228,6 +237,11 @@ func Move(from : CardSlot, to : CardSlot, amount = 999, index = -1):
 			to.AddCard(from.Cards[-c + i])
 			from.RemoveCard(-c + i)
 
+@rpc
+func R_Move(slot_id_from : int, slot_id_to : int, amount : int, index : int):
+	Move(SlotDict[slot_id_from], SlotDict[slot_id_to], amount, index)
+
+
 func Flip(slot : CardSlot, index : int = -1):
 	if index != -1:
 		slot.Cards[index].Flip()
@@ -235,6 +249,11 @@ func Flip(slot : CardSlot, index : int = -1):
 		for card in slot.Cards :
 			card.Flip()
 	slot.Update()
+	
+@rpc
+func R_Flip(slot_id : int, index : int):
+	Flip(SlotDict[slot_id], index)
+
 
 func Populate(slot : CardSlot):
 	var pop = gen_pop
@@ -246,9 +265,14 @@ func Populate(slot : CardSlot):
 	pop.show()
 	slot.Update()
 
-func Shuffle(slot : CardSlot):
+func Shuffle(slot : CardSlot, pseed : int):
+	seed(pseed)
 	slot.Cards.shuffle()
 	slot.Update()
+
+@rpc
+func R_Shuffle(slot_id : int, pseed : int):
+	Shuffle(SlotDict[slot_id], pseed)
 
 func Search(slot):
 	if len(slot.Cards) == 0:
@@ -262,7 +286,15 @@ func Delete(slot):
 	slot.Cards.clear()
 	slot.Update()
 
-func Turn(slot):
+@rpc
+func R_Delete(slot_id : int):
+	Delete(SlotDict[slot_id])
+
+func Turn(slot : CardSlot):
 	for card in slot.Cards:
 		card.Rotate()
 	slot.Update()
+
+@rpc
+func R_Turn(slot_id : int):
+	Turn(SlotDict[slot_id])
