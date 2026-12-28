@@ -1,11 +1,24 @@
 [gd_scene format=3 uid="uid://0h5on06a42ih"]
 
 [ext_resource type="Script" uid="uid://cm6kwonf33swc" path="res://ConnectionMenu.gd" id="1_5dovn"]
+[ext_resource type="Script" uid="uid://cy006uvidc4y" path="res://addons/tube/tube_client.gd" id="2_0wgp5"]
+[ext_resource type="Resource" uid="uid://b1frixumhi500" path="res://tube_context.tres" id="3_dewc4"]
+[ext_resource type="PackedScene" uid="uid://dujkendqt6ls1" path="res://addons/tube/tube_inspector.tscn" id="4_m7sd0"]
 
 [node name="JoinPanel" type="Node2D" unique_id=2032326983]
 script = ExtResource("1_5dovn")
 
+[node name="TubeClient" type="Node" parent="." unique_id=2044136810 node_paths=PackedStringArray("multiplayer_root_node")]
+script = ExtResource("2_0wgp5")
+context = ExtResource("3_dewc4")
+multiplayer_root_node = NodePath("..")
+metadata/_custom_type_script = "uid://cy006uvidc4y"
+
+[node name="TubeInspector" parent="TubeClient" unique_id=976725327 node_paths=PackedStringArray("client") instance=ExtResource("4_m7sd0")]
+client = NodePath("..")
+
 [node name="Panel" type="Panel" parent="." unique_id=695881251]
+offset_left = 524.0
 offset_right = 1152.0
 offset_bottom = 648.0
 
@@ -42,6 +55,11 @@ text = "Server
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Client"
+
+[node name="Label" type="Label" parent="Panel" unique_id=1542074728]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
 
 [connection signal="button_up" from="Panel/VBoxContainer/HBoxContainer/server" to="." method="_on_server_button_up"]
 [connection signal="button_down" from="Panel/VBoxContainer/HBoxContainer/client" to="." method="_on_client_button_down"]
