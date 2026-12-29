@@ -18,10 +18,8 @@
 [ext_resource type="PackedScene" uid="uid://5fbwp7250hjs" path="res://card_texture.tscn" id="13_074og"]
 [ext_resource type="Texture2D" uid="uid://cc1wkjfnsm7y7" path="res://cards/ex/Titaniam_Ally_[Gear_Doll].png" id="14_82xsv"]
 [ext_resource type="Script" uid="uid://bs7hor3i853mg" path="res://SearchMenu.gd" id="16_cegan"]
-[ext_resource type="Script" uid="uid://cy006uvidc4y" path="res://addons/tube/tube_client.gd" id="19_82xsv"]
-[ext_resource type="PackedScene" uid="uid://dujkendqt6ls1" path="res://addons/tube/tube_inspector.tscn" id="20_getpj"]
-[ext_resource type="Resource" uid="uid://b1frixumhi500" path="res://tube_context.tres" id="20_ryguw"]
-[ext_resource type="Script" uid="uid://bb4ya85j5w3yn" path="res://HideShowButton.gd" id="21_getpj"]
+[ext_resource type="Script" uid="uid://dq53gw78h8ibt" path="res://Netmenu.gd" id="17_82xsv"]
+[ext_resource type="PackedScene" uid="uid://d0xak1rv4tda0" path="res://netcode/demo/client_ui.tscn" id="17_cegan"]
 
 [node name="Main" type="Node2D" unique_id=1049606065]
 script = ExtResource("1_5vw27")
@@ -268,7 +266,7 @@ ID = -500
 [node name="deck" parent="P2" unique_id=1222845602 instance=ExtResource("3_272bh")]
 position = Vector2(-377.73563, 3.0517578e-05)
 spell_targets = 0
-ID = -400
+ID = -402
 
 [node name="deck2" parent="P2" unique_id=1216200371 instance=ExtResource("3_272bh")]
 position = Vector2(-481.9878, -0.71401596)
@@ -278,7 +276,7 @@ ID = -400
 [node name="ex" parent="P2" unique_id=1357239773 instance=ExtResource("4_5vw27")]
 position = Vector2(-428.43362, -0.7140198)
 spell_targets = 0
-ID = -400
+ID = -401
 
 [node name="sc0" parent="P2" unique_id=1188485058 instance=ExtResource("5_kek77")]
 position = Vector2(-465.30914, -81.40237)
@@ -543,6 +541,26 @@ max_columns = 4
 same_column_width = true
 icon_scale = 0.3
 
+[node name="Netmenu" type="Button" parent="Control" unique_id=1768395280]
+z_index = 50
+layout_mode = 0
+offset_right = 18.0
+offset_bottom = 18.0
+text = "x"
+script = ExtResource("17_82xsv")
+
+[node name="Panel" type="Panel" parent="Control/Netmenu" unique_id=1938347489]
+layout_mode = 0
+offset_top = 18.0
+offset_right = 469.0
+offset_bottom = 362.0
+
+[node name="ClientUI" parent="Control/Netmenu/Panel" unique_id=1968491779 instance=ExtResource("17_cegan")]
+layout_mode = 0
+offset_top = 27.0
+offset_right = 461.0
+offset_bottom = 338.0
+
 [node name="Hand" type="ScrollContainer" parent="." unique_id=960677573]
 z_index = 50
 anchors_preset = 12
@@ -583,26 +601,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="TubeClient" type="Node" parent="." unique_id=2092059201 node_paths=PackedStringArray("multiplayer_root_node")]
-script = ExtResource("19_82xsv")
-context = ExtResource("20_ryguw")
-multiplayer_root_node = NodePath("..")
-metadata/_custom_type_script = "uid://cy006uvidc4y"
-
-[node name="TubeInspector" parent="TubeClient" unique_id=313516266 node_paths=PackedStringArray("client") instance=ExtResource("20_getpj")]
-z_index = 70
-offset_right = 517.0
-offset_bottom = 697.0
-client = NodePath("..")
-
-[node name="Button" type="Button" parent="TubeClient" unique_id=432065361]
-offset_left = 8.0
-offset_top = 8.0
-offset_right = 40.0
-offset_bottom = 39.0
-text = "X"
-script = ExtResource("21_getpj")
-
 [connection signal="cards_changed" from="P1/Hand" to="Hand" method="_on_hand_cards_changed"]
 [connection signal="focus_exited" from="Control/Search" to="Control/Search" method="_on_focus_exited"]
 [connection signal="gui_input" from="Control/Search" to="Control/Search" method="_on_gui_input"]
@@ -614,9 +612,9 @@ script = ExtResource("21_getpj")
 [connection signal="pressed" from="Control/Search/HBoxContainer/copy" to="Control/Search" method="_on_copy_pressed"]
 [connection signal="pressed" from="Control/Search/HBoxContainer/paste" to="Control/Search" method="_on_paste_pressed"]
 [connection signal="item_selected" from="Control/Search/ItemListShow" to="Control/Search" method="_on_item_list_show_item_selected"]
+[connection signal="pressed" from="Control/Netmenu" to="Control/Netmenu" method="_on_pressed"]
 [connection signal="gui_input" from="Hand" to="Hand" method="_on_gui_input"]
 [connection signal="mouse_entered" from="Hand" to="Hand" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="Hand" to="Hand" method="_on_mouse_exited"]
-[connection signal="pressed" from="TubeClient/Button" to="TubeClient/Button" method="_on_pressed"]
 
 [editable path="Control/ItemListSC"]

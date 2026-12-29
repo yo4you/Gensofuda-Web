@@ -53,8 +53,8 @@ func Close():
 		var n = item_list.get_item_text(i).to_int()
 		for j in range(n):
 			var c = collection_arr[i].duplicate()
-			slot.AddCard(c)
-			c.Flip()
+			CardManager.Instance.AddCard(slot,c)
+			#CardManager.Instance.Flip(slot)
 	hide()
 
 func ToTxt() -> String:

@@ -10,6 +10,8 @@ var mouse_hover
 var drag_start = Vector2.ZERO
 @export var ID = 0
 
+func _ready() -> void:
+	CardManager.Instance.SlotDict[ID] = self
 
 func Update():
 	var i = 0

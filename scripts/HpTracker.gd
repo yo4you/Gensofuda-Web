@@ -16,3 +16,6 @@ func _on__pressedHundred() -> void:
 
 func _on_mouse_exited() -> void:
 	get_viewport().gui_release_focus()
+
+
+	

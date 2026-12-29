@@ -168,12 +168,13 @@ static var Hand_UI
 static var Instance : CardManager
 
 var SlotDict : Dictionary[int, CardSlot] = {}
+var ignore_hpChange = 0
 
 func RegisterSlot(slot : CardSlot):
 	SlotDict[slot.ID] = slot
-	pass
 
 func _init() -> void:
+	#Node.set_multiplayer_authority()
 	Instance = self
 	for card_rc in cards_rc :
 			var rc : Resource = load(card_rc)
@@ -188,6 +189,34 @@ func _ready() -> void:
 	Preview = $Control/Preview
 	Hover = $"Hover"
 	Hand_UI = $Hand
+	get_tree().set_multiplayer(MultiplayerAPI.create_default_interface())
+	
+	$Control/hp1.Tracker.text_set.connect(hp1_set)
+	$Control/hp1.Tracker.text_changed.connect(hp1_set)
+	$Control/hp2.Tracker.text_set.connect(hp2_set)
+	$Control/hp2.Tracker.text_changed.connect(hp2_set)
+
+func hp1_set():
+	if ignore_hpChange:
+		ignore_hpChange -= 1
+		return
+	SetHP.rpc(1, $Control/hp1.Tracker.text, true)
+	
+func hp2_set():
+	if ignore_hpChange:
+		ignore_hpChange -= 1
+		return
+	SetHP.rpc(0, $Control/hp2.Tracker.text, true)
+
+@rpc("any_peer")
+func SetHP(id, text, remote = false):
+	print("hp")
+	if remote :
+		ignore_hpChange += 1
+	if id == 0:
+		$Control/hp1.Tracker.text = text
+	else :
+		$Control/hp2.Tracker.text = text
 
 func GetSpells() -> Dictionary[int, Card]:
 	var out : Dictionary[int, Card] = {}
@@ -214,17 +243,19 @@ func AddCards(slot : CardSlot, new_cards : Array[Card]):
 	for card in new_cards :
 		AddCard(slot, card)
 
-func AddCard(slot : CardSlot, new_card : Card):
+func AddCard(slot : CardSlot, new_card : Card, remote = false):
 	slot.AddCard(new_card)
 	new_card.Flip()
+	if not remote :
+		R_AddCard.rpc(-slot.ID, new_card.ID)
 
-@rpc
+@rpc("any_peer")
 func R_AddCard(slot_id : int, card_id : int):
 	var card = cards[card_id].duplicate()
-	AddCard(SlotDict[slot_id], card)
+	AddCard(SlotDict[slot_id], card, true)
 
 
-func Move(from : CardSlot, to : CardSlot, amount = 999, index = -1):
+func Move(from : CardSlot, to : CardSlot, amount = 999, index = -1, remote = false):
 	if len(from.Cards) == 0 :
 		return
 	if index != -1:
@@ -236,23 +267,27 @@ func Move(from : CardSlot, to : CardSlot, amount = 999, index = -1):
 		for i in range(c):
 			to.AddCard(from.Cards[-c + i])
 			from.RemoveCard(-c + i)
-
-@rpc
+	if not remote :
+		R_Move.rpc(-from.ID, -to.ID, amount, index)
+		
+@rpc("any_peer")
 func R_Move(slot_id_from : int, slot_id_to : int, amount : int, index : int):
-	Move(SlotDict[slot_id_from], SlotDict[slot_id_to], amount, index)
+	Move(SlotDict[slot_id_from], SlotDict[slot_id_to], amount, index, true)
 
 
-func Flip(slot : CardSlot, index : int = -1):
+func Flip(slot : CardSlot, index : int = -1, remote = false):
 	if index != -1:
 		slot.Cards[index].Flip()
 	else:
 		for card in slot.Cards :
 			card.Flip()
 	slot.Update()
-	
-@rpc
+	if not remote :
+		R_Flip.rpc(-slot.ID, index)
+		
+@rpc("any_peer")
 func R_Flip(slot_id : int, index : int):
-	Flip(SlotDict[slot_id], index)
+	Flip(SlotDict[slot_id], index, true)
 
 
 func Populate(slot : CardSlot):
@@ -265,14 +300,16 @@ func Populate(slot : CardSlot):
 	pop.show()
 	slot.Update()
 
-func Shuffle(slot : CardSlot, pseed : int):
+func Shuffle(slot : CardSlot, pseed : int, remote = false):
 	seed(pseed)
 	slot.Cards.shuffle()
 	slot.Update()
+	if not remote :
+		R_Shuffle.rpc(-slot.ID, pseed)
 
-@rpc
+@rpc("any_peer")
 func R_Shuffle(slot_id : int, pseed : int):
-	Shuffle(SlotDict[slot_id], pseed)
+	Shuffle(SlotDict[slot_id], pseed, true)
 
 func Search(slot):
 	if len(slot.Cards) == 0:
@@ -280,21 +317,28 @@ func Search(slot):
 	search_menu.show()
 	search_menu.Show(slot)
 	
-func Delete(slot):
+func Delete(slot, remote = false):
 	for card in slot.Cards:
 		card.queue_free()
 	slot.Cards.clear()
 	slot.Update()
+	if not remote :
+		R_Delete.rpc(-slot.ID)
 
-@rpc
+@rpc("any_peer")
 func R_Delete(slot_id : int):
-	Delete(SlotDict[slot_id])
+	Delete(SlotDict[slot_id], true)
 
-func Turn(slot : CardSlot):
+func Turn(slot : CardSlot, remote = false):
 	for card in slot.Cards:
 		card.Rotate()
 	slot.Update()
+	
+	if not remote :
+		R_Turn.rpc(-slot.ID)
 
-@rpc
+@rpc("any_peer")
 func R_Turn(slot_id : int):
-	Turn(SlotDict[slot_id])
+	Turn(SlotDict[slot_id], true)
+	
+	
