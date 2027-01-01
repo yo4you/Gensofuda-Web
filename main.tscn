@@ -19,7 +19,8 @@
 [ext_resource type="Texture2D" uid="uid://cc1wkjfnsm7y7" path="res://cards/ex/Titaniam_Ally_[Gear_Doll].png" id="14_82xsv"]
 [ext_resource type="Script" uid="uid://bs7hor3i853mg" path="res://SearchMenu.gd" id="16_cegan"]
 [ext_resource type="Script" uid="uid://dq53gw78h8ibt" path="res://Netmenu.gd" id="17_82xsv"]
-[ext_resource type="PackedScene" uid="uid://d0xak1rv4tda0" path="res://netcode/demo/client_ui.tscn" id="17_cegan"]
+[ext_resource type="Script" uid="uid://wgfb8vvpxkha" path="res://netcode/demo/client_ui.gd" id="18_getpj"]
+[ext_resource type="Script" uid="uid://dd8irriksq2si" path="res://netcode/client/multiplayer_client.gd" id="19_getpj"]
 
 [node name="Main" type="Node2D" unique_id=1049606065]
 script = ExtResource("1_5vw27")
@@ -555,11 +556,79 @@ offset_top = 18.0
 offset_right = 469.0
 offset_bottom = 362.0
 
-[node name="ClientUI" parent="Control/Netmenu/Panel" unique_id=1968491779 instance=ExtResource("17_cegan")]
-layout_mode = 0
+[node name="ClientUI" type="Control" parent="Control/Netmenu/Panel" unique_id=1968491779]
+anchors_preset = 0
 offset_top = 27.0
 offset_right = 461.0
 offset_bottom = 338.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("18_getpj")
+
+[node name="Client" type="Node" parent="Control/Netmenu/Panel/ClientUI" unique_id=1003102609]
+script = ExtResource("19_getpj")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/Netmenu/Panel/ClientUI" unique_id=362837569]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Connect" type="HBoxContainer" parent="Control/Netmenu/Panel/ClientUI/VBoxContainer" unique_id=2018202730]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Control/Netmenu/Panel/ClientUI/VBoxContainer/Connect" unique_id=453688658]
+layout_mode = 2
+text = "Connect to:"
+
+[node name="Host" type="LineEdit" parent="Control/Netmenu/Panel/ClientUI/VBoxContainer/Connect" unique_id=463720956]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "wss://server.gensofuda.nl"
+
+[node name="Room" type="Label" parent="Control/Netmenu/Panel/ClientUI/VBoxContainer/Connect" unique_id=1811372676]
+layout_mode = 2
+size_flags_vertical = 5
+text = "Room"
+
+[node name="RoomSecret" type="LineEdit" parent="Control/Netmenu/Panel/ClientUI/VBoxContainer/Connect" unique_id=596011870]
+layout_mode = 2
+placeholder_text = "Lobby"
+
+[node name="Mesh" type="CheckBox" parent="Control/Netmenu/Panel/ClientUI/VBoxContainer/Connect" unique_id=829962375]
+visible = false
+layout_mode = 2
+button_pressed = true
+text = "Mesh"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/Netmenu/Panel/ClientUI/VBoxContainer" unique_id=51094920]
+layout_mode = 2
+
+[node name="Start" type="Button" parent="Control/Netmenu/Panel/ClientUI/VBoxContainer/HBoxContainer" unique_id=746119537]
+layout_mode = 2
+text = "Start"
+
+[node name="Stop" type="Button" parent="Control/Netmenu/Panel/ClientUI/VBoxContainer/HBoxContainer" unique_id=912570247]
+layout_mode = 2
+text = "Stop"
+
+[node name="Seal" type="Button" parent="Control/Netmenu/Panel/ClientUI/VBoxContainer/HBoxContainer" unique_id=133934621]
+layout_mode = 2
+text = "Seal"
+
+[node name="Ping" type="Button" parent="Control/Netmenu/Panel/ClientUI/VBoxContainer/HBoxContainer" unique_id=1397994908]
+layout_mode = 2
+text = "Ping"
+
+[node name="Peers" type="Button" parent="Control/Netmenu/Panel/ClientUI/VBoxContainer/HBoxContainer" unique_id=1563144217]
+layout_mode = 2
+text = "Print peers"
+
+[node name="TextEdit" type="TextEdit" parent="Control/Netmenu/Panel/ClientUI/VBoxContainer" unique_id=223082690]
+layout_mode = 2
+size_flags_vertical = 3
 
 [node name="Hand" type="ScrollContainer" parent="." unique_id=960677573]
 z_index = 50
@@ -613,6 +682,11 @@ grow_vertical = 2
 [connection signal="pressed" from="Control/Search/HBoxContainer/paste" to="Control/Search" method="_on_paste_pressed"]
 [connection signal="item_selected" from="Control/Search/ItemListShow" to="Control/Search" method="_on_item_list_show_item_selected"]
 [connection signal="pressed" from="Control/Netmenu" to="Control/Netmenu" method="_on_pressed"]
+[connection signal="pressed" from="Control/Netmenu/Panel/ClientUI/VBoxContainer/HBoxContainer/Start" to="Control/Netmenu/Panel/ClientUI" method="_on_start_pressed"]
+[connection signal="pressed" from="Control/Netmenu/Panel/ClientUI/VBoxContainer/HBoxContainer/Stop" to="Control/Netmenu/Panel/ClientUI" method="_on_stop_pressed"]
+[connection signal="pressed" from="Control/Netmenu/Panel/ClientUI/VBoxContainer/HBoxContainer/Seal" to="Control/Netmenu/Panel/ClientUI" method="_on_seal_pressed"]
+[connection signal="pressed" from="Control/Netmenu/Panel/ClientUI/VBoxContainer/HBoxContainer/Ping" to="Control/Netmenu/Panel/ClientUI" method="_on_ping_pressed"]
+[connection signal="pressed" from="Control/Netmenu/Panel/ClientUI/VBoxContainer/HBoxContainer/Peers" to="Control/Netmenu/Panel/ClientUI" method="_on_peers_pressed"]
 [connection signal="gui_input" from="Hand" to="Hand" method="_on_gui_input"]
 [connection signal="mouse_entered" from="Hand" to="Hand" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="Hand" to="Hand" method="_on_mouse_exited"]

@@ -18,7 +18,7 @@ func _ready() -> void:
 	multiplayer.peer_disconnected.connect(_mp_peer_disconnected)
 
 
-@rpc("any_peer", "call_local")
+@rpc("any_peer")
 func ping(argument: float) -> void:
 	_log("[Multiplayer] Ping from peer %d: arg: %f" % [multiplayer.get_remote_sender_id(), argument])
 

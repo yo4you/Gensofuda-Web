@@ -195,6 +195,8 @@ func _ready() -> void:
 	$Control/hp1.Tracker.text_changed.connect(hp1_set)
 	$Control/hp2.Tracker.text_set.connect(hp2_set)
 	$Control/hp2.Tracker.text_changed.connect(hp2_set)
+	
+	
 
 func hp1_set():
 	if ignore_hpChange:
