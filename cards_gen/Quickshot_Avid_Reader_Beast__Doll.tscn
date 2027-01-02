@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://deojpnoxsj23y"]
+
+[ext_resource type="Texture2D" uid="uid://dtldqnifxo2on" path="res://cards/fronts/090.png" id="1_qwivg"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_1i5om"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_qhcye"]
+
+[node name="Quickshot_Avid_Reader_Beast__Doll" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_qwivg")
+script = ExtResource("2_1i5om")
+Backside = ExtResource("3_qhcye")
+ID = 2090

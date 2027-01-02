@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://buf4il35lmk3f"]
+
+[ext_resource type="Texture2D" uid="uid://ba7yhk1u0gmp0" path="res://cards/fronts/087.png" id="1_vpedb"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_itn1t"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_wlwwx"]
+
+[node name="Quickshot_Paparazzi_Wing__Doll" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_vpedb")
+script = ExtResource("2_itn1t")
+Backside = ExtResource("3_wlwwx")
+ID = 2087

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dy3a5ss6hy4i2"]
+
+[ext_resource type="Texture2D" uid="uid://e8dk6q4ft3sv" path="res://cards/fronts/134.png" id="1_wpuh4"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_ides4"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_lkb7l"]
+
+[node name="Hakurei_Ascension_Ability__Trick_Curio" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_wpuh4")
+script = ExtResource("2_ides4")
+Backside = ExtResource("3_lkb7l")
+ID = 2134

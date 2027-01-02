@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b1goqpnhlt58y"]
+
+[ext_resource type="Texture2D" uid="uid://cbk8hjytr3s2t" path="res://cards/fronts/162.png" id="1_0nbbv"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_3txwj"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_hef8u"]
+
+[node name="Shining_Sunlight_Skill_Curio" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_0nbbv")
+script = ExtResource("2_3txwj")
+Backside = ExtResource("3_hef8u")
+ID = 2162

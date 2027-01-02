@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c4col2xeqkqt3"]
+
+[ext_resource type="Texture2D" uid="uid://wf0cbr01t1qg" path="res://cards/fronts/091.png" id="1_306i6"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_83en5"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_lkhi4"]
+
+[node name="Quickshot_Free_Press_Wing__Doll" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_306i6")
+script = ExtResource("2_83en5")
+Backside = ExtResource("3_lkhi4")
+ID = 1091

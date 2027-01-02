@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://d0saty3kr3a0m"]
+
+[ext_resource type="Texture2D" uid="uid://kj12e5cr040x" path="res://cards/fronts/136.png" id="1_lx6el"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_d5rr0"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_jcu2r"]
+
+[node name="Ordinary_Grimoire_Ability__Trick_Curio" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_lx6el")
+script = ExtResource("2_d5rr0")
+Backside = ExtResource("3_jcu2r")
+ID = 2136

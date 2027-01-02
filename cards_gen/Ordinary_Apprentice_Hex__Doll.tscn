@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b01jkjb2gfigi"]
+
+[ext_resource type="Texture2D" uid="uid://nnel0rmsnok7" path="res://cards/fronts/060.png" id="1_p4h8m"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_bvqxm"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_o4n0c"]
+
+[node name="Ordinary_Apprentice_Hex__Doll" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_p4h8m")
+script = ExtResource("2_bvqxm")
+Backside = ExtResource("3_o4n0c")
+ID = 2060

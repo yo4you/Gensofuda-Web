@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b8fo5navyw06e"]
+
+[ext_resource type="Texture2D" uid="uid://c6se0blyia4ur" path="res://cards/fronts/051.png" id="1_psc5y"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_ndnhy"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_tkxp3"]
+
+[node name="Hakurei_Elder_Serpent__Doll" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_psc5y")
+script = ExtResource("2_ndnhy")
+Backside = ExtResource("3_tkxp3")
+ID = 2051

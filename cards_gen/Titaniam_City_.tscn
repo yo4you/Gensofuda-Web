@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bfk155djiwa4l"]
+
+[ext_resource type="Texture2D" uid="uid://mdp4nm2erkeu" path="res://cards/fronts/171.png" id="1_7o3pk"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_cf3x1"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_r0nh8"]
+
+[node name="Titaniam_City_" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_7o3pk")
+script = ExtResource("2_cf3x1")
+Backside = ExtResource("3_r0nh8")
+ID = 2171

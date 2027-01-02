@@ -59,6 +59,7 @@ class Lobby extends RefCounted:
 	var mesh: bool = true
 
 	func _init(host_id: int, use_mesh: bool) -> void:
+		
 		host = host_id
 		mesh = use_mesh
 

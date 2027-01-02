@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b25emu7ggfgfv"]
+
+[ext_resource type="Texture2D" uid="uid://b1n7di5y5xj17" path="res://cards/fronts/163.png" id="1_s3e3x"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_mqmuc"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_jejfc"]
+
+[node name="Silent_Moonlight_Skill_Curio" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_s3e3x")
+script = ExtResource("2_mqmuc")
+Backside = ExtResource("3_jejfc")
+ID = 2163

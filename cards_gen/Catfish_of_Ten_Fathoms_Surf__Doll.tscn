@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b31e35xlb0qed"]
+
+[ext_resource type="Texture2D" uid="uid://dnl0x2ptn36rd" path="res://cards/fronts/041.png" id="1_8fn54"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_vl0a0"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_h0xbr"]
+
+[node name="Catfish_of_Ten_Fathoms_Surf__Doll" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_8fn54")
+script = ExtResource("2_vl0a0")
+Backside = ExtResource("3_h0xbr")
+ID = 1041

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dbe0i82pv62ro"]
+
+[ext_resource type="Texture2D" uid="uid://bu81dsot36xk4" path="res://cards/fronts/156.png" id="1_1bv0k"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_jlp5t"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_pxi7m"]
+
+[node name="Quickshot_Breaking_News_Ability__Trick_Curio" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_1bv0k")
+script = ExtResource("2_jlp5t")
+Backside = ExtResource("3_pxi7m")
+ID = 2156

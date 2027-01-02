@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cboaa0tevgh6t"]
+
+[ext_resource type="Texture2D" uid="uid://8aet7wepx3s6" path="res://cards/fronts/028.png" id="1_2vj2i"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_nl1cy"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_vodwp"]
+
+[node name="[Illusionary_Dominance]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_2vj2i")
+script = ExtResource("2_nl1cy")
+Backside = ExtResource("3_vodwp")
+ID = 28

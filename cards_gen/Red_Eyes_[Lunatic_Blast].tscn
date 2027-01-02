@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://d0bl72ytnx3dy"]
+
+[ext_resource type="Texture2D" uid="uid://bvcki8j6p55c3" path="res://cards/fronts/021.png" id="1_7fln0"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_r4a2k"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_iugso"]
+
+[node name="Red_Eyes_[Lunatic_Blast]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_7fln0")
+script = ExtResource("2_r4a2k")
+Backside = ExtResource("3_iugso")
+ID = 21

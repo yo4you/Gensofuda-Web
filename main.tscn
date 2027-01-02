@@ -10,17 +10,20 @@
 [ext_resource type="PackedScene" uid="uid://b82f2vfqgo0d7" path="res://oz.tscn" id="7_efxa6"]
 [ext_resource type="Script" uid="uid://cvocxosh62kud" path="res://scripts/CardMenu.gd" id="9_kek77"]
 [ext_resource type="PackedScene" uid="uid://dpn1p5xjnmcwb" path="res://spirit_slot.tscn" id="9_ycdy4"]
-[ext_resource type="Texture2D" uid="uid://drbpao7vc67ci" path="res://cards/ex/Curious_Salesman_[Sin_Doll].png" id="10_cegan"]
 [ext_resource type="PackedScene" uid="uid://cj60le41alfwp" path="res://PopMenu.tscn" id="10_dg77c"]
 [ext_resource type="PackedScene" uid="uid://cbsj7vxnyta5p" path="res://HP.tscn" id="10_ycdy4"]
 [ext_resource type="Script" uid="uid://cimhci5gy4rn0" path="res://scripts/Hover.gd" id="11_vivmo"]
 [ext_resource type="Script" uid="uid://dwbxli6rmdxpr" path="res://scripts/Hand.gd" id="12_yaehf"]
 [ext_resource type="PackedScene" uid="uid://5fbwp7250hjs" path="res://card_texture.tscn" id="13_074og"]
-[ext_resource type="Texture2D" uid="uid://cc1wkjfnsm7y7" path="res://cards/ex/Titaniam_Ally_[Gear_Doll].png" id="14_82xsv"]
+[ext_resource type="Texture2D" uid="uid://bo0jt8rfwty4w" path="res://cards/fronts/000.png" id="13_82xsv"]
 [ext_resource type="Script" uid="uid://bs7hor3i853mg" path="res://SearchMenu.gd" id="16_cegan"]
 [ext_resource type="Script" uid="uid://dq53gw78h8ibt" path="res://Netmenu.gd" id="17_82xsv"]
 [ext_resource type="Script" uid="uid://wgfb8vvpxkha" path="res://netcode/demo/client_ui.gd" id="18_getpj"]
 [ext_resource type="Script" uid="uid://dd8irriksq2si" path="res://netcode/client/multiplayer_client.gd" id="19_getpj"]
+[ext_resource type="Script" uid="uid://cjbl3xpqb433q" path="res://CardCounter.gd" id="19_ryguw"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_82xsv"]
+load_path = "res://.godot/imported/Curious_Salesman_[Sin_Doll].png-cf6da62588f94afa3f82e23fbb6d662d.ctex"
 
 [node name="Main" type="Node2D" unique_id=1049606065]
 script = ExtResource("1_5vw27")
@@ -147,17 +150,17 @@ position = Vector2(192.08105, 694.06244)
 ID = 500
 
 [node name="deck" parent="P1" unique_id=1022496250 instance=ExtResource("3_272bh")]
-position = Vector2(-89.256996, 285.6224)
+position = Vector2(-56.41042, 286.33646)
 spell_targets = 0
 ID = 402
 
 [node name="deck2" parent="P1" unique_id=99871480 instance=ExtResource("3_272bh")]
-position = Vector2(-207.07625, 284.1943)
+position = Vector2(-150.66582, 286.33646)
 spell_targets = 0
 ID = 400
 
 [node name="ex" parent="P1" unique_id=1457633637 instance=ExtResource("4_5vw27")]
-position = Vector2(-147.80959, 286.33646)
+position = Vector2(-103.53813, 285.6224)
 spell_targets = 0
 ID = 401
 
@@ -202,16 +205,19 @@ scale = Vector2(0.714056, 0.714056)
 ID = 102
 
 [node name="spirit_3" parent="P1" unique_id=510092238 instance=ExtResource("9_ycdy4")]
+visible = false
 position = Vector2(473.41916, 286.33646)
 scale = Vector2(0.714056, 0.714056)
 ID = 103
 
 [node name="spirit_4" parent="P1" unique_id=1284802905 instance=ExtResource("9_ycdy4")]
+visible = false
 position = Vector2(507.69385, 286.33646)
 scale = Vector2(0.714056, 0.714056)
 ID = 104
 
 [node name="spirit_5" parent="P1" unique_id=1008278985 instance=ExtResource("9_ycdy4")]
+visible = false
 position = Vector2(541.25446, 286.33646)
 scale = Vector2(0.714056, 0.714056)
 ID = 105
@@ -232,16 +238,19 @@ scale = Vector2(0.714056, 0.714056)
 ID = 108
 
 [node name="spirit_9" parent="P1" unique_id=190504379 instance=ExtResource("9_ycdy4")]
+visible = false
 position = Vector2(473.41916, 332.7501)
 scale = Vector2(0.714056, 0.714056)
 ID = 109
 
 [node name="spirit_10" parent="P1" unique_id=2003642138 instance=ExtResource("9_ycdy4")]
+visible = false
 position = Vector2(507.69385, 332.7501)
 scale = Vector2(0.714056, 0.714056)
 ID = 110
 
 [node name="spirit_11" parent="P1" unique_id=1028704979 instance=ExtResource("9_ycdy4")]
+visible = false
 position = Vector2(541.25446, 333.46417)
 scale = Vector2(0.714056, 0.714056)
 ID = 111
@@ -251,7 +260,7 @@ visible = false
 modulate = Color(0.48235294, 1, 1, 0.5058824)
 position = Vector2(51.99997, -59.999992)
 scale = Vector2(0.14490736, 0.14490736)
-texture = ExtResource("10_cegan")
+texture = SubResource("CompressedTexture2D_82xsv")
 script = ExtResource("11_vivmo")
 
 [node name="P2" type="Node2D" parent="." unique_id=1897343917]
@@ -265,32 +274,32 @@ rotation = 3.1415925
 ID = -500
 
 [node name="deck" parent="P2" unique_id=1222845602 instance=ExtResource("3_272bh")]
-position = Vector2(-377.73563, 3.0517578e-05)
+position = Vector2(-372.73724, -15.7092085)
 spell_targets = 0
 ID = -402
 
 [node name="deck2" parent="P2" unique_id=1216200371 instance=ExtResource("3_272bh")]
-position = Vector2(-481.9878, -0.71401596)
+position = Vector2(-465.56454, -15.7092)
 spell_targets = 0
 ID = -400
 
 [node name="ex" parent="P2" unique_id=1357239773 instance=ExtResource("4_5vw27")]
-position = Vector2(-428.43362, -0.7140198)
+position = Vector2(-418.43683, -15.709203)
 spell_targets = 0
 ID = -401
 
 [node name="sc0" parent="P2" unique_id=1188485058 instance=ExtResource("5_kek77")]
-position = Vector2(-465.30914, -81.40237)
+position = Vector2(-465.56454, -80.6883)
 spell_targets = 0
 ID = -300
 
 [node name="sc1" parent="P2" unique_id=1201727264 instance=ExtResource("5_kek77")]
-position = Vector2(-418.30914, -81.40237)
+position = Vector2(-419.1509, -80.6883)
 spell_targets = 0
 ID = -301
 
 [node name="sc2" parent="P2" unique_id=1302733552 instance=ExtResource("5_kek77")]
-position = Vector2(-371.3091, -81.40237)
+position = Vector2(-372.7372, -80.68831)
 spell_targets = 0
 ID = -302
 
@@ -320,16 +329,19 @@ scale = Vector2(0.714056, 0.714056)
 ID = -102
 
 [node name="spirit_3" parent="P2" unique_id=1679265536 instance=ExtResource("9_ycdy4")]
+visible = false
 position = Vector2(152.09393, -40.701225)
 scale = Vector2(0.714056, 0.714056)
 ID = -103
 
 [node name="spirit_4" parent="P2" unique_id=2033558228 instance=ExtResource("9_ycdy4")]
+visible = false
 position = Vector2(186.36864, -40.701225)
 scale = Vector2(0.714056, 0.714056)
 ID = -104
 
 [node name="spirit_5" parent="P2" unique_id=863816138 instance=ExtResource("9_ycdy4")]
+visible = false
 position = Vector2(219.92924, -40.701225)
 scale = Vector2(0.714056, 0.714056)
 ID = -105
@@ -350,16 +362,19 @@ scale = Vector2(0.714056, 0.714056)
 ID = -108
 
 [node name="spirit_9" parent="P2" unique_id=1388814556 instance=ExtResource("9_ycdy4")]
+visible = false
 position = Vector2(152.09393, 5.712429)
 scale = Vector2(0.714056, 0.714056)
 ID = -109
 
 [node name="spirit_10" parent="P2" unique_id=1095323523 instance=ExtResource("9_ycdy4")]
+visible = false
 position = Vector2(186.36864, 5.712429)
 scale = Vector2(0.714056, 0.714056)
 ID = -110
 
 [node name="spirit_11" parent="P2" unique_id=364177246 instance=ExtResource("9_ycdy4")]
+visible = false
 position = Vector2(219.92924, 5.712429)
 scale = Vector2(0.714056, 0.714056)
 ID = -111
@@ -399,24 +414,24 @@ script = ExtResource("9_kek77")
 
 [node name="hp2" parent="Control" unique_id=2006381852 instance=ExtResource("10_ycdy4")]
 layout_mode = 0
-offset_left = 1052.0
-offset_top = 161.0
-offset_right = 1129.0
-offset_bottom = 269.0
+offset_left = 83.0
+offset_top = 58.0
+offset_right = 160.0
+offset_bottom = 166.0
 
 [node name="hp1" parent="Control" unique_id=327160373 instance=ExtResource("10_ycdy4")]
 layout_mode = 0
-offset_left = 14.0
-offset_top = 195.0
-offset_right = 91.0
-offset_bottom = 304.0
+offset_left = 993.0
+offset_top = 448.0
+offset_right = 1070.0
+offset_bottom = 557.0
 
 [node name="Preview" type="Sprite2D" parent="Control" unique_id=381508509]
 visible = false
 z_index = 206
 position = Vector2(32, 26.999998)
-scale = Vector2(0.9444444, 0.96153843)
-texture = ExtResource("14_82xsv")
+scale = Vector2(0.60444444, 0.61538464)
+texture = ExtResource("13_82xsv")
 centered = false
 
 [node name="ItemListSC" parent="Control" unique_id=1911449053 instance=ExtResource("10_dg77c")]
@@ -426,16 +441,13 @@ layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_bottom = 0.0
-offset_left = 489.0
-offset_top = 81.0
-offset_right = 1121.0
-offset_bottom = 562.0
+offset_left = 461.0
+offset_top = 85.0
+offset_right = 1127.0
+offset_bottom = 595.0
 grow_horizontal = 0
 grow_vertical = 1
 isSpell = true
-
-[node name="close" parent="Control/ItemListSC/HBoxContainer" parent_id_path=PackedInt32Array(1911449053, 1891026923) index="0" unique_id=1915189153]
-text = "✔"
 
 [node name="count" parent="Control/ItemListSC/HBoxContainer" parent_id_path=PackedInt32Array(1911449053, 1891026923) index="2" unique_id=892347689]
 visible = false
@@ -460,10 +472,10 @@ layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_bottom = 0.0
-offset_left = 499.0
+offset_left = 461.0
 offset_top = 84.0
-offset_right = 1106.0
-offset_bottom = 568.0
+offset_right = 1125.0
+offset_bottom = 595.0
 grow_horizontal = 0
 grow_vertical = 1
 isEx = true
@@ -475,10 +487,10 @@ layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_bottom = 0.0
-offset_left = 500.0
-offset_top = 69.0
-offset_right = 1093.0
-offset_bottom = 568.0
+offset_left = 461.0
+offset_top = 84.0
+offset_right = 1127.0
+offset_bottom = 595.0
 grow_horizontal = 0
 grow_vertical = 1
 
@@ -551,10 +563,11 @@ text = "x"
 script = ExtResource("17_82xsv")
 
 [node name="Panel" type="Panel" parent="Control/Netmenu" unique_id=1938347489]
+visible = false
 layout_mode = 0
-offset_top = 18.0
+offset_top = 31.0
 offset_right = 469.0
-offset_bottom = 362.0
+offset_bottom = 375.0
 
 [node name="ClientUI" type="Control" parent="Control/Netmenu/Panel" unique_id=1968491779]
 anchors_preset = 0
@@ -629,6 +642,42 @@ text = "Print peers"
 [node name="TextEdit" type="TextEdit" parent="Control/Netmenu/Panel/ClientUI/VBoxContainer" unique_id=223082690]
 layout_mode = 2
 size_flags_vertical = 3
+
+[node name="CardCounter2" type="Label" parent="Control" unique_id=800071943 node_paths=PackedStringArray("hand", "deck", "ex", "hz", "oz")]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 53.0
+offset_right = 78.0
+offset_bottom = 180.0
+text = "Hand : 5
+Deck : 40
+EX : 12
+HZ : 10
+OZ : 10"
+script = ExtResource("19_ryguw")
+hand = NodePath("../../P2/Hand")
+deck = NodePath("../../P1/deck")
+ex = NodePath("../../P2/ex")
+hz = NodePath("../../P2/hz")
+oz = NodePath("../../P2/oz")
+
+[node name="CardCounter1" type="Label" parent="Control" unique_id=307373312 node_paths=PackedStringArray("hand", "deck", "ex", "hz", "oz")]
+layout_mode = 0
+offset_left = 1077.0
+offset_top = 444.0
+offset_right = 1147.0
+offset_bottom = 571.0
+text = "Hand : 5
+Deck : 40
+EX : 12
+HZ : 10
+OZ : 10"
+script = ExtResource("19_ryguw")
+hand = NodePath("../../P1/Hand")
+deck = NodePath("../../P1/deck")
+ex = NodePath("../../P1/ex")
+hz = NodePath("../../P1/hz")
+oz = NodePath("../../P1/oz")
 
 [node name="Hand" type="ScrollContainer" parent="." unique_id=960677573]
 z_index = 50

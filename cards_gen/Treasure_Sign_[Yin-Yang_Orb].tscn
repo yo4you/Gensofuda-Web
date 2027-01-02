@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cvdva6qk17rri"]
+
+[ext_resource type="Texture2D" uid="uid://iunfndrk7cf4" path="res://cards/fronts/001.png" id="1_w76t3"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_ftre7"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_qmmtm"]
+
+[node name="Treasure_Sign_[Yin-Yang_Orb]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_w76t3")
+script = ExtResource("2_ftre7")
+Backside = ExtResource("3_qmmtm")
+ID = 1

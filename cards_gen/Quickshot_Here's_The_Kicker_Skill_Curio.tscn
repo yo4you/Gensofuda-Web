@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dxignum75a4j3"]
+
+[ext_resource type="Texture2D" uid="uid://du0g1ohs1i1c1" path="res://cards/fronts/155.png" id="1_khfet"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_p20vm"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_tjtcs"]
+
+[node name="Quickshot_Here\'s_The_Kicker_Skill_Curio" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_khfet")
+script = ExtResource("2_p20vm")
+Backside = ExtResource("3_tjtcs")
+ID = 2155

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cmuph64hhk12s"]
+
+[ext_resource type="Texture2D" uid="uid://c1mxdligw5dgt" path="res://cards/fronts/030.png" id="1_x1jpn"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_p5ta3"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_rplxu"]
+
+[node name="Sea_Opening_[The_Day_the_Sea_Split]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_x1jpn")
+script = ExtResource("2_p5ta3")
+Backside = ExtResource("3_rplxu")
+ID = 30

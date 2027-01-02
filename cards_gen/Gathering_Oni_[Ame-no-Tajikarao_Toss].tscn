@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c2gp674cnq6xi"]
+
+[ext_resource type="Texture2D" uid="uid://kyqcphcd5siq" path="res://cards/fronts/023.png" id="1_g328g"]
+[ext_resource type="Script" uid="uid://cd3e40a5fse51" path="res://scripts/Card.gd" id="2_if3ha"]
+[ext_resource type="Texture2D" uid="uid://db5v7v5nytfam" path="res://cards/meta/card_back.png" id="3_b6a36"]
+
+[node name="Gathering_Oni_[Ame-no-Tajikarao_Toss]" type="Sprite2D" unique_id=697532299]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_g328g")
+script = ExtResource("2_if3ha")
+Backside = ExtResource("3_b6a36")
+ID = 23
