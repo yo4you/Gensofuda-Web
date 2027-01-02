@@ -18,6 +18,7 @@
 [ext_resource type="Texture2D" uid="uid://bo0jt8rfwty4w" path="res://cards/fronts/000.png" id="13_82xsv"]
 [ext_resource type="Script" uid="uid://bs7hor3i853mg" path="res://SearchMenu.gd" id="16_cegan"]
 [ext_resource type="Script" uid="uid://dq53gw78h8ibt" path="res://Netmenu.gd" id="17_82xsv"]
+[ext_resource type="PackedScene" uid="uid://dk1876rmfgrae" path="res://netcode/socket/scene/main.tscn" id="17_ryguw"]
 [ext_resource type="Script" uid="uid://wgfb8vvpxkha" path="res://netcode/demo/client_ui.gd" id="18_getpj"]
 [ext_resource type="Script" uid="uid://dd8irriksq2si" path="res://netcode/client/multiplayer_client.gd" id="19_getpj"]
 [ext_resource type="Script" uid="uid://cjbl3xpqb433q" path="res://CardCounter.gd" id="19_ryguw"]
@@ -563,13 +564,16 @@ text = "x"
 script = ExtResource("17_82xsv")
 
 [node name="Panel" type="Panel" parent="Control/Netmenu" unique_id=1938347489]
-visible = false
 layout_mode = 0
 offset_top = 31.0
 offset_right = 469.0
 offset_bottom = 375.0
 
+[node name="Main" parent="Control/Netmenu/Panel" unique_id=74487777 instance=ExtResource("17_ryguw")]
+layout_mode = 1
+
 [node name="ClientUI" type="Control" parent="Control/Netmenu/Panel" unique_id=1968491779]
+visible = false
 anchors_preset = 0
 offset_top = 27.0
 offset_right = 461.0
